@@ -195,7 +195,7 @@ class GDNP3LayerWrapper(nn.Module):
     """
 
     def __init__(self, teacher: DSALayerWrapper, subsample_dim: int = 512,
-                 layer_idx: int = 0):
+                 layer_idx: int = 0, beta_init: float = 0.5, lam_init: float = 0.9):
         super().__init__()
         from gdnp3 import GDNP3Attention
 
@@ -211,6 +211,8 @@ class GDNP3LayerWrapper(nn.Module):
             head_dim=teacher.head_dim,
             subsample_dim=subsample_dim,
             layer_idx=layer_idx,
+            beta_init=beta_init,
+            lam_init=lam_init,
         )
         self.attention.inherit_from_attention(teacher)
 
@@ -284,8 +286,14 @@ def calibrate_layer(
             # Student forward
             student_out = student(x, freqs)
 
-            # MSE loss
-            loss = F.mse_loss(student_out, teacher_out)
+            # MSE loss + cosine alignment (drives scale AND direction)
+            mse = F.mse_loss(student_out, teacher_out)
+            cos_sim = F.cosine_similarity(
+                student_out.reshape(-1, student_out.shape[-1]),
+                teacher_out.reshape(-1, teacher_out.shape[-1]),
+                dim=-1,
+            ).mean()
+            loss = mse + 0.5 * (1.0 - cos_sim)
 
             optimizer.zero_grad()
             loss.backward()
@@ -294,6 +302,7 @@ def calibrate_layer(
             scheduler.step()
 
             losses.append(loss.item())
+            self_cos = cos_sim.item()
             if loss.item() < best_loss:
                 best_loss = loss.item()
                 if save_dir:
@@ -310,7 +319,7 @@ def calibrate_layer(
             step += 1
             if step % log_every == 0:
                 avg = sum(losses[-50:]) / len(losses[-50:])
-                print(f"    step {step:4d}/{steps} | loss: {avg:.6f} | best: {best_loss:.6f}")
+                print(f"    step {step:4d}/{steps} | loss: {avg:.6f} | cos: {self_cos:.4f} | best: {best_loss:.6f}")
 
             del x, teacher_out, student_out, loss
 

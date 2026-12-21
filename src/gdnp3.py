@@ -126,8 +126,10 @@ class GDNP3Attention(nn.Module):
         self.feature_map = P3FeatureMap(head_dim, subsample_dim, layer_idx, base_seed)
 
         # Per-head learnable decay (log-space, for numerical stability)
-        A = torch.empty(num_heads, dtype=torch.float32).uniform_(0, 16)
-        self.A_log = nn.Parameter(torch.log(A))
+        # Initialised toward the canonical steady state: the default sigmoidal
+        # decay sits near lam_init ~ 0.99 at zero update; kept for structure
+        A = torch.full((num_heads,), -math.log(0.99), dtype=torch.float32)
+        self.A_log = nn.Parameter(A)
         dt_min, dt_max, dt_floor = 1e-3, 0.1, 1e-4
         dt = torch.exp(
             torch.rand(num_heads) * (math.log(dt_max) - math.log(dt_min)) + math.log(dt_min)
@@ -189,8 +191,12 @@ class GDNP3Attention(nn.Module):
         beta: torch.Tensor,       # [B,H,1]
         state: torch.Tensor,      # [B,H,D,dv]
     ) -> tuple[torch.Tensor, torch.Tensor]:
-        """Single recurrent step: S_t = (I - beta kk^T)(lam * S_{t-1}) + beta v k^T."""
-        D = q_psi.shape[-1]
+        """Single recurrent step: S_t = (I - beta kk^T)(lam * S_{t-1}) + beta v k^T.
+
+        The readout uses the canonical P3 convention (no extra 1/sqrt(D)):
+        the psi subsampling alpha = sqrt(head_dim^3 / D) already keeps the
+        map magnitude O(1) — an extra division collapses the signal ~2600x
+        and starved calibration (measured)."""
         # Decay state: lam * S
         state = state * lam.unsqueeze(-1)                          # [B,H,D,dv]
         # Write term: beta * v k^T
@@ -201,8 +207,8 @@ class GDNP3Attention(nn.Module):
         # Gated update: S = S + beta * (kv - erase)
         beta_exp = beta.unsqueeze(-1)                                # [B,H,1,1]
         state = state + beta_exp * (kv - erase)
-        # Readout: q^T S / sqrt(D)
-        o = torch.einsum("bhd,bhdv->bhv", q_psi, state) / math.sqrt(D)
+        # Readout: q^T S (canonical P3 scaling)
+        o = torch.einsum("bhd,bhdv->bhv", q_psi, state)
         return o, state
 
     def forward(
