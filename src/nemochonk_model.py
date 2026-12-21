@@ -246,10 +246,12 @@ def calibrate_layer(
     device: str = "mps",
     log_every: int = 100,
     save_dir: str | None = None,
+    logger=None,
 ) -> dict:
     """Train GDNP3 student to match DSA teacher on calibration inputs.
 
-    Only GDNP3-specific params are trained. Uses MSE loss on attention output.
+    Only GDNP3-specific params are trained. Uses MSE + cosine loss.
+    If logger is provided, logs metrics per step.
     """
     teacher = teacher.to(device).eval()
     student = student.to(device).train()
@@ -317,6 +319,13 @@ def calibrate_layer(
                                os.path.join(save_dir, f"layer_{student.layer_idx:02d}_best.pt"))
 
             step += 1
+            self_cos = cos_sim.item()
+            if logger:
+                logger.log({
+                    f"layer_{student.layer_idx:02d}/loss": loss.item(),
+                    f"layer_{student.layer_idx:02d}/mse": mse.item(),
+                    f"layer_{student.layer_idx:02d}/cos_sim": self_cos,
+                }, step=step)
             if step % log_every == 0:
                 avg = sum(losses[-50:]) / len(losses[-50:])
                 print(f"    step {step:4d}/{steps} | loss: {avg:.6f} | cos: {self_cos:.4f} | best: {best_loss:.6f}")
