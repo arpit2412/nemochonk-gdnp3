@@ -115,10 +115,10 @@ class GDNP3Attention(nn.Module):
         self.q_norm = nn.RMSNorm(head_dim, eps=1e-5)
         self.k_norm = nn.RMSNorm(head_dim, eps=1e-5)
 
-        # Causal depthwise conv on v (short, kernel=4)
+        # Causal depthwise conv on v (operates on kv_dim, then GQA-expand)
         self.v_conv = nn.Conv1d(
-            self.v_dim, self.v_dim, kernel_size=conv_size,
-            groups=self.v_dim, padding=0, bias=False,
+            self.kv_dim, self.kv_dim, kernel_size=conv_size,
+            groups=self.kv_dim, padding=0, bias=False,
         )
         self.conv_pad_size = conv_size - 1
 
@@ -155,35 +155,26 @@ class GDNP3Attention(nn.Module):
         # Conv: identity (first tap = 1, rest = 0)
         nn.init.zeros_(self.v_conv.weight)
         with torch.no_grad():
-            for h in range(self.v_dim):
+            for h in range(self.kv_dim):
                 self.v_conv.weight[h, 0, 0] = 1.0
 
         # Output gate: g_proj -> 0 -> sigmoid(0) = 0.5
         nn.init.zeros_(self.g_proj.weight)
-        nn.init.zeros_(self.g_proj.bias)
+        if self.g_proj.bias is not None:
+            nn.init.zeros_(self.g_proj.bias)
 
     def inherit_from_attention(self, attn: nn.Module):
         """Copy q/k/v/o weights from the DSA attention block being replaced.
 
-        Handles GQA group mapping: the source has num_kv_heads key/value heads;
-        we expand k_proj/v_proj to num_heads via repeat_interleave on load and
-        keep the expanded copies.
+        The DSA attention has wq/wk/wv/wo matching our shapes directly
+        (the model uses n_kv_heads=1, so wk/wv are already [head_dim, hidden]).
         """
         with torch.no_grad():
             self.q_proj.weight.copy_(attn.wq.weight)
-            if hasattr(attn.wq, 'bias') and attn.wq.bias is not None:
-                self.q_proj.bias.copy_(attn.wq.bias)
             self.o_proj.weight.copy_(attn.wo.weight)
-
-            # K/V: GQA — expand kv heads to full num_heads
-            kw = attn.wk.weight  # [kv_dim, hidden]
-            vw = attn.wv.weight  # [kv_dim, hidden]
-            self.k_proj.weight.copy_(
-                kw.repeat_interleave(self.num_key_value_groups, dim=0)
-            )
-            self.v_proj.weight.copy_(
-                vw.repeat_interleave(self.num_key_value_groups, dim=0)
-            )
+            # k/v: DSA has kv_heads=1, our k_proj/v_proj also have kv_heads=1
+            self.k_proj.weight.copy_(attn.wk.weight)
+            self.v_proj.weight.copy_(attn.wv.weight)
 
     def psi(self, x: torch.Tensor) -> torch.Tensor:
         """Map [B,T,H,head_dim] -> [B,T,H,subsample_dim] via cubic Kronecker."""
@@ -199,15 +190,19 @@ class GDNP3Attention(nn.Module):
         state: torch.Tensor,      # [B,H,D,dv]
     ) -> tuple[torch.Tensor, torch.Tensor]:
         """Single recurrent step: S_t = (I - beta kk^T)(lam * S_{t-1}) + beta v k^T."""
-        # Rank-1 erase: decay state, then outer-product correction
-        state = state * lam.unsqueeze(-1)                          # lam * S   [B,H,D,dv]
-        kv = torch.einsum("bhd,bhv->bhdv", k_psi, v)               # k v^T     [B,H,D,dv]
-        erase = torch.einsum("bhd,bhx->bhd", k_psi,
-                             torch.einsum("bhd,bhdv->bhv", k_psi, state))  # k (k^T S)
-        # Gated update
-        state = state - beta.unsqueeze(-1) * erase + beta.unsqueeze(-1) * kv
-        # Readout
-        o = torch.einsum("bhd,bhdv->bhv", q_psi, state) / math.sqrt(self.subsample_dim)
+        D = q_psi.shape[-1]
+        # Decay state: lam * S
+        state = state * lam.unsqueeze(-1)                          # [B,H,D,dv]
+        # Write term: beta * v k^T
+        kv = torch.einsum("bhd,bhv->bhdv", k_psi, v)               # [B,H,D,dv]
+        # Erase term: k (k^T S) — first compute k^T @ S
+        ks = torch.einsum("bhd,bhdv->bhv", k_psi, state)           # [B,H,dv]
+        erase = torch.einsum("bhd,bhv->bhdv", k_psi, ks)           # [B,H,D,dv]
+        # Gated update: S = S + beta * (kv - erase)
+        beta_exp = beta.unsqueeze(-1)                                # [B,H,1,1]
+        state = state + beta_exp * (kv - erase)
+        # Readout: q^T S / sqrt(D)
+        o = torch.einsum("bhd,bhdv->bhv", q_psi, state) / math.sqrt(D)
         return o, state
 
     def forward(
@@ -223,23 +218,28 @@ class GDNP3Attention(nn.Module):
     ) -> tuple[torch.Tensor, ...]:
         B, T, _ = hidden_states.shape
         H = self.num_heads
+        KV = self.num_key_value_heads
         D = self.subsample_dim
         dv = self.head_dim
 
         # Project
         q = self.q_proj(hidden_states).view(B, T, H, self.head_dim)
-        k = self.k_proj(hidden_states).view(B, T, H, self.head_dim)
-        v = self.v_proj(hidden_states).view(B, T, H, self.head_dim)
+        k = self.k_proj(hidden_states).view(B, T, KV, self.head_dim)
+        v = self.v_proj(hidden_states).view(B, T, KV, self.head_dim)
 
         # Normalise QK before psi
         q = self.q_norm(q)
         k = self.k_norm(k)
 
-        # Causal depthwise conv on v
-        v_t = F.pad(v.reshape(B * H, T, self.head_dim).transpose(1, 2),
+        # Causal depthwise conv on v (GQA: only kv heads)
+        v_t = F.pad(v.reshape(B * KV, T, self.head_dim).transpose(1, 2),
                      (self.conv_pad_size, 0))
         v_t = self.v_conv(v_t).transpose(1, 2)
-        v = v_t.reshape(B, T, H, self.head_dim)
+        v = v_t.reshape(B, T, KV, self.head_dim)
+
+        # GQA: expand kv heads to full heads
+        k = k.repeat_interleave(self.num_key_value_groups, dim=2)   # [B,T,H,head_dim]
+        v = v.repeat_interleave(self.num_key_value_groups, dim=2)
 
         # P3 cubic map
         q_psi = self.psi(q)    # [B,T,H,D]
