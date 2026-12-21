@@ -25,8 +25,12 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from .mxfp4 import ue8m0_to_float, DequantizedLinear
-from .gdnp3 import GDNP3Attention
+try:
+    from .mxfp4 import ue8m0_to_float, DequantizedLinear
+    from .gdnp3 import GDNP3Attention
+except ImportError:
+    from mxfp4 import ue8m0_to_float, DequantizedLinear
+    from gdnp3 import GDNP3Attention
 
 
 # ---------------------------------------------------------------------------
