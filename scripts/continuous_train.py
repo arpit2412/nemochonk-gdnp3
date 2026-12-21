@@ -151,8 +151,11 @@ class ContinuousTrainer:
             if os.path.exists(best_path):
                 try:
                     ckpt = torch.load(best_path, map_location=self.device)
-                    student.load_state_dict(ckpt, strict=False)
-                    print(f"    Resumed from best checkpoint (loss={ckpt.get('loss', '?')})")
+                    # Support both raw state_dict and wrapped checkpoints
+                    sd = ckpt.get("student_state_dict", ckpt)
+                    student.load_state_dict(sd, strict=False)
+                    loss_meta = ckpt.get("loss", "?") if isinstance(ckpt, dict) else "?"
+                    print(f"    Resumed from best checkpoint (loss={loss_meta})")
                 except Exception:
                     pass
 

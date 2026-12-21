@@ -297,7 +297,14 @@ def calibrate_layer(
             if loss.item() < best_loss:
                 best_loss = loss.item()
                 if save_dir:
-                    torch.save(student.state_dict(),
+                    ckpt = {
+                        "student_state_dict": student.state_dict(),
+                        "loss": loss.item(),
+                        "step": step,
+                        "layer_idx": student.layer_idx,
+                        "subsample_dim": student.attention.subsample_dim,
+                    }
+                    torch.save(ckpt,
                                os.path.join(save_dir, f"layer_{student.layer_idx:02d}_best.pt"))
 
             step += 1
@@ -308,7 +315,14 @@ def calibrate_layer(
             del x, teacher_out, student_out, loss
 
     if save_dir:
-        torch.save(student.state_dict(),
+        ckpt = {
+            "student_state_dict": student.state_dict(),
+            "loss": losses[-1] if losses else 0,
+            "step": step,
+            "layer_idx": student.layer_idx,
+            "subsample_dim": student.attention.subsample_dim,
+        }
+        torch.save(ckpt,
                    os.path.join(save_dir, f"layer_{student.layer_idx:02d}_last.pt"))
 
     return {"layer_idx": student.layer_idx, "best_loss": best_loss,
