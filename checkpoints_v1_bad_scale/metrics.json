@@ -1,0 +1,50 @@
+[
+  {
+    "layer_idx": 5,
+    "best_loss": 0.4043004512786865,
+    "final_loss": 0.40621012449264526,
+    "steps": 500
+  },
+  {
+    "layer_idx": 12,
+    "best_loss": 0.37463435530662537,
+    "final_loss": 0.3806229531764984,
+    "steps": 500
+  },
+  {
+    "layer_idx": 21,
+    "best_loss": 0.32204490900039673,
+    "final_loss": 0.3278975486755371,
+    "steps": 500
+  },
+  {
+    "layer_idx": 30,
+    "best_loss": 0.51663738489151,
+    "final_loss": 0.5266413688659668,
+    "steps": 500
+  },
+  {
+    "layer_idx": 39,
+    "best_loss": 0.574039101600647,
+    "final_loss": 0.5808817148208618,
+    "steps": 500
+  },
+  {
+    "layer_idx": 48,
+    "best_loss": 0.799649178981781,
+    "final_loss": 0.8175991773605347,
+    "steps": 500
+  },
+  {
+    "layer_idx": 57,
+    "best_loss": 2.151604413986206,
+    "final_loss": 2.1602978706359863,
+    "steps": 500
+  },
+  {
+    "layer_idx": 64,
+    "best_loss": 5.311456203460693,
+    "final_loss": 5.376878261566162,
+    "steps": 500
+  }
+]
