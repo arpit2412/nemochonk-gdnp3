@@ -1,0 +1,40 @@
+# Model weights (downloaded, not in git)
+models/
+*.safetensors
+*.bin
+*.ckpt
+
+# Checkpoints (synced to S3, not in git)
+checkpoints/
+*.pt
+
+# Data
+data/
+*.zip
+*.arrow
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Results
+results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem
+credentials*
+
+# IDE
+.vscode/
+.idea/
+
+# MPS crash logs
+*.crash
