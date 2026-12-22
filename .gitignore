@@ -38,3 +38,9 @@ credentials*
 
 # MPS crash logs
 *.crash
+
+# W&B local runs (synced to CoreWeave Forge)
+wandb/
+logs/
+checkpoints_v1_bad_scale/
+checkpoints_v2_wrong_scale/
