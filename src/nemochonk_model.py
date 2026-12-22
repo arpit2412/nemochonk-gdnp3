@@ -300,32 +300,31 @@ def calibrate_layer(
 
         losses.append(loss.item())
         self_cos = cos_sim.item()
-            if loss.item() < best_loss:
-                best_loss = loss.item()
-                if save_dir:
-                    ckpt = {
-                        "student_state_dict": student.state_dict(),
-                        "loss": loss.item(),
-                        "step": step,
-                        "layer_idx": student.layer_idx,
-                        "subsample_dim": student.attention.subsample_dim,
-                    }
-                    torch.save(ckpt,
-                               os.path.join(save_dir, f"layer_{student.layer_idx:02d}_best.pt"))
+        if loss.item() < best_loss:
+            best_loss = loss.item()
+            if save_dir:
+                ckpt = {
+                    "student_state_dict": student.state_dict(),
+                    "loss": loss.item(),
+                    "step": step,
+                    "layer_idx": student.layer_idx,
+                    "subsample_dim": student.attention.subsample_dim,
+                }
+                torch.save(ckpt,
+                           os.path.join(save_dir, f"layer_{student.layer_idx:02d}_best.pt"))
 
-            step += 1
-            self_cos = cos_sim.item()
-            if logger:
-                logger.log({
-                    f"layer_{student.layer_idx:02d}/loss": loss.item(),
-                    f"layer_{student.layer_idx:02d}/mse": mse.item(),
-                    f"layer_{student.layer_idx:02d}/cos_sim": self_cos,
-                }, step=step)
-            if step % log_every == 0:
-                avg = sum(losses[-50:]) / len(losses[-50:])
-                print(f"    step {step:4d}/{steps} | loss: {avg:.6f} | cos: {self_cos:.4f} | best: {best_loss:.6f}")
+        step += 1
+        if logger:
+            logger.log({
+                f"layer_{student.layer_idx:02d}/loss": loss.item(),
+                f"layer_{student.layer_idx:02d}/mse": mse.item(),
+                f"layer_{student.layer_idx:02d}/cos_sim": self_cos,
+            }, step=step)
+        if step % log_every == 0:
+            avg = sum(losses[-50:]) / len(losses[-50:])
+            print(f"    step {step:4d}/{steps} | loss: {avg:.6f} | cos: {self_cos:.4f} | best: {best_loss:.6f}")
 
-            del x, teacher_out, student_out, loss
+        del x, teacher_out, student_out, loss
 
     if save_dir:
         ckpt = {
