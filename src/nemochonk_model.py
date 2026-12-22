@@ -268,27 +268,22 @@ def calibrate_layer(
     losses = []
     best_loss = float("inf")
     step = 0
-
-    # Precompute freqs for longest sequence
-    max_len = max(inp.shape[1] for inp in calibration_inputs)
-    freqs_cis_full = precompute_freqs_cis(teacher.head_dim, max_len)
+    freqs_cis_full = precompute_freqs_cis(teacher.head_dim, 256)
 
     while step < steps:
-        for x in calibration_inputs:
-            if step >= steps:
-                break
-            x = x.to(device)
-            B, T, _ = x.shape
-            freqs = freqs_cis_full[:T].to(device)
+        # Generate fresh random input each iteration (prevents overfitting)
+        B = 2; T = max(32, min(256, 32 + (step % 5) * 16))
+        x = torch.randn(B, T, teacher.dim, device=device)
+        freqs = freqs_cis_full[:T].to(device)
 
-            # Teacher forward
-            with torch.no_grad():
-                teacher_out = teacher(x, freqs)
+        # Teacher forward
+        with torch.no_grad():
+            teacher_out = teacher(x, freqs)
 
             # Student forward
             student_out = student(x, freqs)
 
-            # MSE loss + cosine alignment (drives scale AND direction)
+            # MSE loss + cosine alignment
             mse = F.mse_loss(student_out, teacher_out)
             cos_sim = F.cosine_similarity(
                 student_out.reshape(-1, student_out.shape[-1]),

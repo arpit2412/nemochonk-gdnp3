@@ -1,0 +1,16 @@
+  DSA layer 5: loaded 6/6 weight groups
+Layer  5 D=256: cos=-0.0003, mse=0.5049, s_std=0.210, t_std=0.678
+  DSA layer 12: loaded 6/6 weight groups
+Layer 12 D=256: cos=0.0014, mse=0.4724, s_std=0.223, t_std=0.655
+  DSA layer 21: loaded 6/6 weight groups
+Layer 21 D=256: cos=-0.0003, mse=0.4211, s_std=0.194, t_std=0.616
+  DSA layer 30: loaded 6/6 weight groups
+Layer 30 D=512: cos=0.0000, mse=0.6660, s_std=0.253, t_std=0.765
+  DSA layer 39: loaded 6/6 weight groups
+Layer 39 D=512: cos=-0.0004, mse=0.7802, s_std=0.308, t_std=0.831
+  DSA layer 48: loaded 6/6 weight groups
+Layer 48 D=512: cos=0.0002, mse=1.0216, s_std=0.307, t_std=0.967
+  DSA layer 57: loaded 6/6 weight groups
+Layer 57 D=1024: cos=0.0019, mse=2.7976, s_std=0.577, t_std=1.559
+  DSA layer 64: loaded 6/6 weight groups
+Layer 64 D=1024: cos=0.0008, mse=6.5664, s_std=0.703, t_std=2.478

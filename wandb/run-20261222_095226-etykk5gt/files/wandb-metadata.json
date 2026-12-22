@@ -1,0 +1,39 @@
+{
+  "os":  "macOS-26.6-arm64-arm-64bit",
+  "python":  "CPython 3.10.21",
+  "startedAt":  "2026-12-21T23:22:26.791384Z",
+  "program":  "<stdin>",
+  "git":  {
+    "remote":  "https://github.com/arpit2412/nemochonk-gdnp3.git",
+    "commit":  "161fe525d9ef0b1b3e1769f1d54862549d0eb57c"
+  },
+  "email":  "services@p3state.ai",
+  "root":  "/Users/arpit/Desktop/P3/nemochonk-gdnp3",
+  "host":  "Arpits-MacBook-Pro-2.local",
+  "executable":  "/opt/homebrew/opt/python@3.10/bin/python3.10",
+  "cpu_count":  18,
+  "cpu_count_logical":  18,
+  "disk":  {
+    "/":  {
+      "total":  "1995165736960",
+      "used":  "1335873556480"
+    }
+  },
+  "memory":  {
+    "total":  "68719476736"
+  },
+  "cpu":  {
+    "model":  "Apple M5 Max"
+  },
+  "apple":  {
+    "name":  "Apple M5 Max",
+    "ecpuCores":  12,
+    "pcpuCores":  6,
+    "gpuCores":  40,
+    "memoryGb":  64,
+    "swapTotalBytes":  "23622320128",
+    "ramTotalBytes":  "68719476736",
+    "macModel":  "Mac17,6"
+  },
+  "writerId":  "01a29ae9-da6c-71d0-bb91-cdec15a79323"
+}

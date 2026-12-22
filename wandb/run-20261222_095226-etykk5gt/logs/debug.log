@@ -1,0 +1,23 @@
+2026-12-22 09:52:26,793 INFO    MainThread:16403 [wandb_setup.py:_flush():81] Current SDK version is 0.32.0
+2026-12-22 09:52:26,793 INFO    MainThread:16403 [wandb_setup.py:_flush():81] Configure stats pid to 16403
+2026-12-22 09:52:26,793 INFO    MainThread:16403 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-22 09:52:26,794 INFO    MainThread:16403 [wandb_init.py:setup_run_log_directory():746] Logging user logs to /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_095226-etykk5gt/logs/debug.log
+2026-12-22 09:52:26,794 INFO    MainThread:16403 [wandb_init.py:setup_run_log_directory():747] Logging internal logs to /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_095226-etykk5gt/logs/debug-internal.log
+2026-12-22 09:52:26,794 INFO    MainThread:16403 [wandb_init.py:init():790] calling init triggers
+2026-12-22 09:52:26,794 INFO    MainThread:16403 [wandb_init.py:init():795] wandb.init called with sweep_config: {}
+config: {'beta_init': 0.5, 'lam_init': 0.9, 'device': 'mps', 'loss': 'mse+cos', '_wandb': {}}
+2026-12-22 09:52:26,794 INFO    MainThread:16403 [wandb_init.py:init():838] starting backend
+2026-12-22 09:52:26,794 INFO    MainThread:16403 [wandb_init.py:init():853] sending inform_init request
+2026-12-22 09:52:26,797 INFO    MainThread:16403 [wandb_init.py:init():858] backend started and connected
+2026-12-22 09:52:26,815 INFO    MainThread:16403 [wandb_init.py:init():928] updated telemetry
+2026-12-22 09:52:26,859 INFO    MainThread:16403 [wandb_init.py:init():946] communicating run to backend with 90.0 second timeout
+2026-12-22 09:52:27,522 INFO    MainThread:16403 [wandb_run.py:_console_start():2508] atexit reg
+2026-12-22 09:52:27,522 INFO    MainThread:16403 [wandb_run.py:_redirect():2358] redirect: wrap_raw
+2026-12-22 09:52:27,522 INFO    MainThread:16403 [wandb_run.py:_redirect():2427] Wrapping output streams.
+2026-12-22 09:52:27,522 INFO    MainThread:16403 [wandb_run.py:_redirect():2450] Redirects installed.
+2026-12-22 09:52:27,523 INFO    MainThread:16403 [wandb_init.py:init():1013] run started, returning control to user process
+2026-12-22 11:34:45,099 INFO    MainThread:16403 [wandb_run.py:_finish():2280] finishing run p3-state-ai/p3-nemochonk/etykk5gt
+2026-12-22 11:34:45,099 INFO    MainThread:16403 [wandb_run.py:_atexit_cleanup():2475] got exitcode: 0
+2026-12-22 11:34:45,099 INFO    MainThread:16403 [wandb_run.py:_restore():2457] restore
+2026-12-22 11:34:45,099 INFO    MainThread:16403 [wandb_run.py:_restore():2463] restore done
+2026-12-22 11:34:48,279 INFO    MainThread:16403 [wandb_run.py:_footer_sync_info():3936] logging synced files
