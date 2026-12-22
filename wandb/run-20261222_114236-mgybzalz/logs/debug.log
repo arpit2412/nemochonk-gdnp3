@@ -1,0 +1,41 @@
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_setup.py:_flush():81] Current SDK version is 0.32.0
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_setup.py:_flush():81] Configure stats pid to 60242
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_init.py:setup_run_log_directory():746] Logging user logs to /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_114236-mgybzalz/logs/debug.log
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_init.py:setup_run_log_directory():747] Logging internal logs to /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_114236-mgybzalz/logs/debug-internal.log
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_init.py:init():790] calling init triggers
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_init.py:init():795] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_init.py:init():838] starting backend
+2026-12-22 11:42:36,758 INFO    MainThread:60242 [wandb_init.py:init():853] sending inform_init request
+2026-12-22 11:42:36,761 INFO    MainThread:60242 [wandb_init.py:init():858] backend started and connected
+2026-12-22 11:42:36,771 INFO    MainThread:60242 [wandb_init.py:init():928] updated telemetry
+2026-12-22 11:42:36,814 INFO    MainThread:60242 [wandb_init.py:init():946] communicating run to backend with 90.0 second timeout
+2026-12-22 11:42:37,413 INFO    MainThread:60242 [wandb_run.py:_console_start():2508] atexit reg
+2026-12-22 11:42:37,414 INFO    MainThread:60242 [wandb_run.py:_redirect():2358] redirect: wrap_raw
+2026-12-22 11:42:37,414 INFO    MainThread:60242 [wandb_run.py:_redirect():2427] Wrapping output streams.
+2026-12-22 11:42:37,414 INFO    MainThread:60242 [wandb_run.py:_redirect():2450] Redirects installed.
+2026-12-22 11:42:37,415 INFO    MainThread:60242 [wandb_init.py:init():1013] run started, returning control to user process
+2026-12-22 11:42:38,514 INFO    wandb-AsyncioManager-main:60242 [service_client.py:_forward_responses():122] [no run ID] Reached EOF.
+2026-12-22 11:42:38,514 INFO    wandb-AsyncioManager-main:60242 [mailbox.py:close():154] [no run ID] Closing mailbox, abandoning 1 handles.
+2026-12-22 11:42:38,515 ERROR   wandb-AsyncioManager-main:60242 [asyncio_manager.py:fn_wrap_exceptions():197] Uncaught exception in run_soon callback.
+Traceback (most recent call last):
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 195, in fn_wrap_exceptions
+    await fn()
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/lib/run_messages.py", line 90, in loop
+    await asyncio_compat.race(
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 279, in race
+    async with open_task_group(race=True) as tg:
+  File "/opt/homebrew/Cellar/python@3.10/3.10.21/Frameworks/Python.framework/Versions/3.10/lib/python3.10/contextlib.py", line 206, in __aexit__
+    await anext(self.gen)
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 241, in open_task_group
+    await task_group._wait_all(race=race, timeout=exit_timeout)
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 181, in _wait_all
+    raise exc
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/lib/run_messages.py", line 113, in _print_all
+    result = await handle.wait_async(timeout=None)
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/mailbox/mailbox_handle.py", line 127, in wait_async
+    response = await self._handle.wait_async(timeout=timeout)
+  File "/opt/homebrew/lib/python3.10/site-packages/wandb/sdk/mailbox/response_handle.py", line 123, in wait_async
+    raise HandleAbandonedError()
+wandb.sdk.mailbox.mailbox_handle.HandleAbandonedError

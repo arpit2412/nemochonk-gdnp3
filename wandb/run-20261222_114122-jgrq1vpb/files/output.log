@@ -1,0 +1,14 @@
+  DSA layer 5: loaded 6/6 weight groups
+Starting test calibration...
+  Trainable params: 13,420,336
+Traceback (most recent call last):
+  File "<string>", line 13, in <module>
+  File "/Users/arpit/Desktop/P3/nemochonk-gdnp3/src/nemochonk_model.py", line 296, in calibrate_layer
+    loss.backward()
+  File "/opt/homebrew/lib/python3.10/site-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/opt/homebrew/lib/python3.10/site-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/opt/homebrew/lib/python3.10/site-packages/torch/autograd/graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn

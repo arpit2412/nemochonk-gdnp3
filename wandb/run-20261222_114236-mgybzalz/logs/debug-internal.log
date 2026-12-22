@@ -1,0 +1,17 @@
+{"time":"2026-12-22T11:42:36.760569+10:30","level":"INFO","msg":"wandb-core"}
+{"time":"2026-12-22T11:42:36.760638+10:30","level":"INFO","msg":"stream: starting","core version":"0.32.0"}
+{"time":"2026-12-22T11:42:36.760881+10:30","level":"INFO","msg":"stream: created new stream","id":"mgybzalz"}
+{"time":"2026-12-22T11:42:36.760911+10:30","level":"INFO","msg":"handler: started"}
+{"time":"2026-12-22T11:42:36.761024+10:30","level":"INFO","msg":"stream: started"}
+{"time":"2026-12-22T11:42:36.761035+10:30","level":"INFO","msg":"writer: started","stream_id":"mgybzalz"}
+{"time":"2026-12-22T11:42:36.761057+10:30","level":"INFO","msg":"sender: started"}
+{"time":"2026-12-22T11:42:37.870947+10:30","level":"INFO","msg":"filestream: sending request","total_files":1,"console_offset":0,"console_lines":2}
+{"time":"2026-12-22T11:42:38.385516+10:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-12-22T11:42:38.385549+10:30","level":"INFO","msg":"filestream: server marks its responses with the response-origin header"}
+{"time":"2026-12-22T11:42:39.898242+10:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-12-22T11:42:39.898575+10:30","level":"INFO","msg":"filestream: sending request","total_files":3,"events_offset":0,"events_lines":1,"console_offset":2,"console_lines":13,"uploaded_len":5,"complete":true,"exit_code":1}
+{"time":"2026-12-22T11:42:40.254925+10:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-12-22T11:42:40.257501+10:30","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-12-22T11:42:40.257556+10:30","level":"INFO","msg":"handler: closed"}
+{"time":"2026-12-22T11:42:40.257645+10:30","level":"INFO","msg":"sender: closed"}
+{"time":"2026-12-22T11:42:40.257664+10:30","level":"INFO","msg":"stream: all finished"}

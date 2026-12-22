@@ -280,26 +280,26 @@ def calibrate_layer(
         with torch.no_grad():
             teacher_out = teacher(x, freqs)
 
-            # Student forward
-            student_out = student(x, freqs)
+        # Student forward (must track gradients)
+        student_out = student(x, freqs)
 
-            # MSE loss + cosine alignment
-            mse = F.mse_loss(student_out, teacher_out)
-            cos_sim = F.cosine_similarity(
-                student_out.reshape(-1, student_out.shape[-1]),
-                teacher_out.reshape(-1, teacher_out.shape[-1]),
-                dim=-1,
-            ).mean()
-            loss = mse + 0.5 * (1.0 - cos_sim)
+        # MSE loss + cosine alignment
+        mse = F.mse_loss(student_out, teacher_out)
+        cos_sim = F.cosine_similarity(
+            student_out.reshape(-1, student_out.shape[-1]),
+            teacher_out.reshape(-1, teacher_out.shape[-1]),
+            dim=-1,
+        ).mean()
+        loss = mse + 0.5 * (1.0 - cos_sim)
 
-            optimizer.zero_grad()
-            loss.backward()
-            torch.nn.utils.clip_grad_norm_(trainable, 1.0)
-            optimizer.step()
-            scheduler.step()
+        optimizer.zero_grad()
+        loss.backward()
+        torch.nn.utils.clip_grad_norm_(trainable, 1.0)
+        optimizer.step()
+        scheduler.step()
 
-            losses.append(loss.item())
-            self_cos = cos_sim.item()
+        losses.append(loss.item())
+        self_cos = cos_sim.item()
             if loss.item() < best_loss:
                 best_loss = loss.item()
                 if save_dir:
