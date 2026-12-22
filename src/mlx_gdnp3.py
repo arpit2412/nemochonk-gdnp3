@@ -40,8 +40,12 @@ def cubic_features(x, idx_a, idx_b, idx_c):
     return (scale * a * b * c).astype(x.dtype)
 
 
-def normalize_psi(x, output_dtype=None, eps=1e-6):
-    """L2-normalize features in fp32, cast back to value dtype."""
+def normalize_psi(x, output_dtype=None, eps=1e-4):
+    """L2-normalize cubic features in fp32 with eps FLOOR, cast back.
+
+    Matches canonical P3 (p3_mixer.py): eps floor bounds 1/||psi|| in the
+    backward when a zero appears in sampled cubic coords, WITHOUT changing
+    the sign of the signed cubic (positive-scalar divide)."""
     z = x.astype(mx.float32)
     z = z * mx.rsqrt(mx.sum(z * z, axis=-1, keepdims=True) + eps)
     return z.astype(x.dtype if output_dtype is None else output_dtype)

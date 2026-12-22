@@ -247,13 +247,22 @@ class GDNP3Attention(nn.Module):
         k = k.repeat_interleave(self.num_key_value_groups, dim=2)   # [B,T,H,head_dim]
         v = v.repeat_interleave(self.num_key_value_groups, dim=2)
 
-        # P3 cubic map
+        # P3 cubic map — the SIGNED cubic kernel kappa_3(q,k)=(q.k)^3.
+        # psi(x) = alpha * x[a] x[b] x[c] is an ODD (cubic) function of x,
+        # so psi(-x) = -psi(x) and the readout psi(q)^T psi(k) estimates
+        # (q^T k)^3 which is SIGNED: positive attention for aligned tokens,
+        # NEGATIVE attention (repulsion) for anti-aligned tokens. This is the
+        # defining difference from softmax/GLA/Mamba (all non-negative).
         q_psi = self.psi(q)    # [B,T,H,D]
         k_psi = self.psi(k)    # [B,T,H,D]
 
-        # L2-normalise psi vectors for bounded delta operator
-        q_psi = F.normalize(q_psi, p=2, dim=-1)
-        k_psi = F.normalize(k_psi, p=2, dim=-1)
+        # L2-normalise with eps FLOOR (canonical P3 stability): a zero in the
+        # sampled cubic coords can make ||psi|| tiny, and 1/||psi|| in backward
+        # explodes to inf. The eps floor bounds the gradient WITHOUT changing
+        # the sign — normalising by a positive scalar preserves the signed
+        # cubic selectitivy. (Matches p3_mixer.py exactly.)
+        q_psi = F.normalize(q_psi, p=2, dim=-1, eps=1e-4)
+        k_psi = F.normalize(k_psi, p=2, dim=-1, eps=1e-4)
 
         # Per-coordinate decay lam, per-head write gate beta
         lam = torch.sigmoid(self.W_lam(hidden_states))        # [B,T,D]

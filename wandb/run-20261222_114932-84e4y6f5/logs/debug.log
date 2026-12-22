@@ -16,3 +16,8 @@ config: {'_wandb': {}}
 2026-12-22 11:49:32,890 INFO    MainThread:63040 [wandb_run.py:_redirect():2427] Wrapping output streams.
 2026-12-22 11:49:32,890 INFO    MainThread:63040 [wandb_run.py:_redirect():2450] Redirects installed.
 2026-12-22 11:49:32,891 INFO    MainThread:63040 [wandb_init.py:init():1013] run started, returning control to user process
+2026-12-22 14:01:44,948 INFO    MainThread:63040 [wandb_run.py:_finish():2280] finishing run p3-state-ai/p3-nemochonk/84e4y6f5
+2026-12-22 14:01:44,948 INFO    MainThread:63040 [wandb_run.py:_atexit_cleanup():2475] got exitcode: 0
+2026-12-22 14:01:44,949 INFO    MainThread:63040 [wandb_run.py:_restore():2457] restore
+2026-12-22 14:01:44,949 INFO    MainThread:63040 [wandb_run.py:_restore():2463] restore done
+2026-12-22 14:01:48,370 INFO    MainThread:63040 [wandb_run.py:_footer_sync_info():3936] logging synced files
