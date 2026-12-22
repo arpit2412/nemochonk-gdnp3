@@ -122,6 +122,11 @@ class GDPForward(nn.Module):
         k = k.reshape(B, T, nh, H, D)                         # [B,T,3,24,128]
         v = v.reshape(B, T, nh, H, dv)                        # [B,T,3,24,64]
 
+        # L2-normalise keys (eps floor) — standard in DeltaNet/GDP to bound
+        # the |k k^T| erase magnitude and prevent state explosion on outlier
+        # embeddings (the NaN source observed for high-vocab tokens at T>=32).
+        k = F.normalize(k, p=2, dim=-1, eps=1e-4)
+
         # Decay: per-head, scalar
         g_decay = F.softplus(self.w_decay(x))                 # [B,T,24]
         decay = self.A_log.float() + g_decay * self.dt_bias.float()
