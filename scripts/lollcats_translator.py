@@ -201,13 +201,19 @@ def recalibrate_gates(
     freqs_full = precompute_freqs_cis(teacher.head_dim, max(i.shape[1] for i in inputs)).to(device)
 
     for step in range(steps):
-        x = inputs[step % len(inputs)].to(device)
+        # Clone to avoid graph reuse errors on repeated inputs
+        x = inputs[step % len(inputs)].clone().detach().requires_grad_(False).to(device)
+        if step % 3 == 0:  # mix with fresh random for regularisation
+            x = torch.randn_like(x).to(device)
         freqs = freqs_full[:x.shape[1]]
+        student.zero_grad()
+        opt.zero_grad()
         with torch.no_grad():
             t = teacher(x, freqs)
         s = student(x, freqs)
         loss = F.mse_loss(s, t)
-        opt.zero_grad(); loss.backward(); opt.step()
+        loss.backward()
+        opt.step()
 
         if step % 100 == 0:
             print(f"    gate step {step}/{steps} loss {loss.item():.4f}")
