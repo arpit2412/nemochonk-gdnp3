@@ -1,0 +1,10 @@
+wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/arpit/.netrc.
+wandb: Currently logged in as: p3state (p3-state-ai) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
+wandb: setting up run 84e4y6f5
+wandb: Tracking run with wandb version 0.32.0
+wandb: Run data is saved locally in /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_114932-84e4y6f5
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run calib-auto
+wandb: ⭐️ View project at https://forge.coreweave.com/wandb/p3-state-ai/p3-nemochonk
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/p3-state-ai/p3-nemochonk/runs/84e4y6f5
+Layer 5 D=256 3000 steps

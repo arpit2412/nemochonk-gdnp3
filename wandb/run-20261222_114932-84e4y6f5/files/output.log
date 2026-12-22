@@ -1,0 +1,6 @@
+Layer 5 D=256 3000 steps
+  DSA layer 5: loaded 6/6 weight groups
+  Trainable params: 13,420,336
+    step  100/3000 | loss: 0.956613 | cos: 0.0005 | best: 0.941734
+    step  200/3000 | loss: 0.955581 | cos: -0.0014 | best: 0.941734
+    step  300/3000 | loss: 0.956849 | cos: -0.0018 | be

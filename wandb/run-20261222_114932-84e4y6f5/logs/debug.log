@@ -1,0 +1,18 @@
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_setup.py:_flush():81] Current SDK version is 0.32.0
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_setup.py:_flush():81] Configure stats pid to 63040
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_init.py:setup_run_log_directory():746] Logging user logs to /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_114932-84e4y6f5/logs/debug.log
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_init.py:setup_run_log_directory():747] Logging internal logs to /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_114932-84e4y6f5/logs/debug-internal.log
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_init.py:init():790] calling init triggers
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_init.py:init():795] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_init.py:init():838] starting backend
+2026-12-22 11:49:32,257 INFO    MainThread:63040 [wandb_init.py:init():853] sending inform_init request
+2026-12-22 11:49:32,259 INFO    MainThread:63040 [wandb_init.py:init():858] backend started and connected
+2026-12-22 11:49:32,268 INFO    MainThread:63040 [wandb_init.py:init():928] updated telemetry
+2026-12-22 11:49:32,315 INFO    MainThread:63040 [wandb_init.py:init():946] communicating run to backend with 90.0 second timeout
+2026-12-22 11:49:32,890 INFO    MainThread:63040 [wandb_run.py:_console_start():2508] atexit reg
+2026-12-22 11:49:32,890 INFO    MainThread:63040 [wandb_run.py:_redirect():2358] redirect: wrap_raw
+2026-12-22 11:49:32,890 INFO    MainThread:63040 [wandb_run.py:_redirect():2427] Wrapping output streams.
+2026-12-22 11:49:32,890 INFO    MainThread:63040 [wandb_run.py:_redirect():2450] Redirects installed.
+2026-12-22 11:49:32,891 INFO    MainThread:63040 [wandb_init.py:init():1013] run started, returning control to user process
