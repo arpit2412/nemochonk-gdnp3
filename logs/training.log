@@ -1,45 +1,45 @@
 wandb: [wandb.login()] Loaded credentials for https://api.forge.coreweave.com from /Users/arpit/.netrc.
 wandb: Currently logged in as: p3state (p3-state-ai) to https://api.forge.coreweave.com. Use `wandb login --relogin` to force relogin
-wandb: setting up run 84e4y6f5
+wandb: setting up run qbeqwxhm
 wandb: Tracking run with wandb version 0.32.0
-wandb: Run data is saved locally in /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_114932-84e4y6f5
+wandb: Run data is saved locally in /Users/arpit/Desktop/P3/nemochonk-gdnp3/wandb/run-20261222_140429-qbeqwxhm
 wandb: Run `wandb offline` to turn off syncing.
 wandb: Syncing run calib-auto
 wandb: ⭐️ View project at https://forge.coreweave.com/wandb/p3-state-ai/p3-nemochonk
-wandb: 🚀 View run at https://forge.coreweave.com/wandb/p3-state-ai/p3-nemochonk/runs/84e4y6f5
+wandb: 🚀 View run at https://forge.coreweave.com/wandb/p3-state-ai/p3-nemochonk/runs/qbeqwxhm
 Layer 5 D=256 3000 steps
   DSA layer 5: loaded 6/6 weight groups
   Trainable params: 13,420,336
-    step  100/3000 | loss: 0.956613 | cos: 0.0005 | best: 0.941734
-    step  200/3000 | loss: 0.955581 | cos: -0.0014 | best: 0.941734
-    step  300/3000 | loss: 0.956849 | cos: -0.0018 | best: 0.941734
-    step  400/3000 | loss: 0.955940 | cos: 0.0041 | best: 0.941734
-    step  500/3000 | loss: 0.955868 | cos: 0.0000 | best: 0.941734
-    step  600/3000 | loss: 0.955714 | cos: -0.0004 | best: 0.941734
-    step  700/3000 | loss: 0.955107 | cos: 0.0021 | best: 0.941734
-    step  800/3000 | loss: 0.955558 | cos: -0.0015 | best: 0.941734
-    step  900/3000 | loss: 0.954808 | cos: 0.0004 | best: 0.941734
-    step 1000/3000 | loss: 0.954952 | cos: -0.0009 | best: 0.941734
-    step 1100/3000 | loss: 0.955521 | cos: 0.0014 | best: 0.940844
-    step 1200/3000 | loss: 0.954768 | cos: 0.0005 | best: 0.940844
-    step 1300/3000 | loss: 0.954614 | cos: 0.0006 | best: 0.940844
-    step 1400/3000 | loss: 0.953712 | cos: 0.0015 | best: 0.938475
-    step 1500/3000 | loss: 0.954729 | cos: 0.0027 | best: 0.938475
-    step 1600/3000 | loss: 0.955045 | cos: 0.0021 | best: 0.938475
-    step 1700/3000 | loss: 0.954114 | cos: 0.0022 | best: 0.938475
-    step 1800/3000 | loss: 0.954244 | cos: 0.0030 | best: 0.938475
-    step 1900/3000 | loss: 0.954848 | cos: 0.0019 | best: 0.938475
-    step 2000/3000 | loss: 0.954953 | cos: 0.0009 | best: 0.938475
-    step 2100/3000 | loss: 0.954706 | cos: 0.0017 | best: 0.938475
-    step 2200/3000 | loss: 0.955267 | cos: 0.0022 | best: 0.938475
-    step 2300/3000 | loss: 0.953784 | cos: -0.0013 | best: 0.938475
-    step 2400/3000 | loss: 0.954602 | cos: 0.0067 | best: 0.938475
-    step 2500/3000 | loss: 0.952892 | cos: 0.0040 | best: 0.938475
-    step 2600/3000 | loss: 0.953901 | cos: 0.0060 | best: 0.938475
-    step 2700/3000 | loss: 0.948917 | cos: 0.0090 | best: 0.938475
-    step 2800/3000 | loss: 0.948033 | cos: 0.0148 | best: 0.938237
-    step 2900/3000 | loss: 0.945288 | cos: 0.0214 | best: 0.924286
-    step 3000/3000 | loss: 0.942783 | cos: 0.0165 | best: 0.924286
+    step  100/3000 | loss: 0.954531 | cos: 0.0030 | best: 0.941468
+    step  200/3000 | loss: 0.956055 | cos: -0.0014 | best: 0.941468
+    step  300/3000 | loss: 0.955305 | cos: -0.0013 | best: 0.941468
+    step  400/3000 | loss: 0.956749 | cos: 0.0030 | best: 0.941468
+    step  500/3000 | loss: 0.953376 | cos: -0.0029 | best: 0.941468
+    step  600/3000 | loss: 0.954311 | cos: -0.0003 | best: 0.940239
+    step  700/3000 | loss: 0.955938 | cos: 0.0021 | best: 0.940239
+    step  800/3000 | loss: 0.954850 | cos: 0.0010 | best: 0.940239
+    step  900/3000 | loss: 0.954883 | cos: 0.0013 | best: 0.940239
+    step 1000/3000 | loss: 0.954625 | cos: 0.0020 | best: 0.940239
+    step 1100/3000 | loss: 0.953046 | cos: 0.0045 | best: 0.940239
+    step 1200/3000 | loss: 0.954214 | cos: 0.0035 | best: 0.940239
+    step 1300/3000 | loss: 0.953215 | cos: -0.0010 | best: 0.940239
+    step 1400/3000 | loss: 0.952154 | cos: 0.0056 | best: 0.939938
+    step 1500/3000 | loss: 0.951990 | cos: 0.0078 | best: 0.939161
+    step 1600/3000 | loss: 0.951932 | cos: 0.0081 | best: 0.939161
+    step 1700/3000 | loss: 0.951141 | cos: 0.0071 | best: 0.939161
+    step 1800/3000 | loss: 0.949697 | cos: 0.0056 | best: 0.937988
+    step 1900/3000 | loss: 0.950013 | cos: 0.0070 | best: 0.937988
+    step 2000/3000 | loss: 0.949236 | cos: 0.0066 | best: 0.937988
+    step 2100/3000 | loss: 0.949524 | cos: 0.0105 | best: 0.937988
+    step 2200/3000 | loss: 0.949827 | cos: 0.0131 | best: 0.937378
+    step 2300/3000 | loss: 0.948171 | cos: 0.0175 | best: 0.937378
+    step 2400/3000 | loss: 0.946595 | cos: 0.0197 | best: 0.936433
+    step 2500/3000 | loss: 0.943874 | cos: 0.0288 | best: 0.933416
+    step 2600/3000 | loss: 0.941000 | cos: 0.0300 | best: 0.925479
+    step 2700/3000 | loss: 0.939686 | cos: 0.0372 | best: 0.925479
+    step 2800/3000 | loss: 0.940739 | cos: 0.0355 | best: 0.918445
+    step 2900/3000 | loss: 0.939208 | cos: 0.0298 | best: 0.918445
+    step 3000/3000 | loss: 0.939360 | cos: 0.0360 | best: 0.918445
 Layer 12 D=256 3000 steps
 wandb: WARNING Tried to log to step 1 that is less than the current step 3001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 2 that is less than the current step 3001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
@@ -3043,36 +3043,36 @@ wandb: WARNING Tried to log to step 2999 that is less than the current step 3001
 wandb: WARNING Tried to log to step 3000 that is less than the current step 3001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
   DSA layer 12: loaded 6/6 weight groups
   Trainable params: 13,420,336
-    step  100/3000 | loss: 0.926851 | cos: 0.0014 | best: 0.918404
-    step  200/3000 | loss: 0.926946 | cos: 0.0047 | best: 0.918381
-    step  300/3000 | loss: 0.925920 | cos: -0.0005 | best: 0.916891
-    step  400/3000 | loss: 0.926832 | cos: 0.0029 | best: 0.916891
-    step  500/3000 | loss: 0.926706 | cos: -0.0018 | best: 0.908243
-    step  600/3000 | loss: 0.926643 | cos: 0.0007 | best: 0.908243
-    step  700/3000 | loss: 0.926940 | cos: 0.0044 | best: 0.908243
-    step  800/3000 | loss: 0.925891 | cos: 0.0039 | best: 0.908243
-    step  900/3000 | loss: 0.925950 | cos: -0.0029 | best: 0.908243
-    step 1000/3000 | loss: 0.926402 | cos: 0.0025 | best: 0.908243
-    step 1100/3000 | loss: 0.924884 | cos: 0.0010 | best: 0.908243
-    step 1200/3000 | loss: 0.923863 | cos: 0.0054 | best: 0.908243
-    step 1300/3000 | loss: 0.923848 | cos: 0.0027 | best: 0.906503
-    step 1400/3000 | loss: 0.924082 | cos: 0.0110 | best: 0.906503
-    step 1500/3000 | loss: 0.924191 | cos: 0.0075 | best: 0.906503
-    step 1600/3000 | loss: 0.923523 | cos: 0.0063 | best: 0.906503
-    step 1700/3000 | loss: 0.922293 | cos: 0.0042 | best: 0.906503
-    step 1800/3000 | loss: 0.922820 | cos: 0.0094 | best: 0.906503
-    step 1900/3000 | loss: 0.921681 | cos: 0.0055 | best: 0.906503
-    step 2000/3000 | loss: 0.922579 | cos: 0.0102 | best: 0.906503
-    step 2100/3000 | loss: 0.921045 | cos: 0.0082 | best: 0.906503
-    step 2200/3000 | loss: 0.921071 | cos: 0.0129 | best: 0.906503
-    step 2300/3000 | loss: 0.921135 | cos: 0.0094 | best: 0.906503
-    step 2400/3000 | loss: 0.917828 | cos: 0.0181 | best: 0.906503
-    step 2500/3000 | loss: 0.915426 | cos: 0.0184 | best: 0.898847
-    step 2600/3000 | loss: 0.912109 | cos: 0.0232 | best: 0.898847
-    step 2700/3000 | loss: 0.910640 | cos: 0.0536 | best: 0.888642
-    step 2800/3000 | loss: 0.909950 | cos: 0.0262 | best: 0.888642
-    step 2900/3000 | loss: 0.912190 | cos: 0.0445 | best: 0.888642
-    step 3000/3000 | loss: 0.909733 | cos: 0.0247 | best: 0.888642
+    step  100/3000 | loss: 0.927387 | cos: 0.0014 | best: 0.918060
+    step  200/3000 | loss: 0.926562 | cos: 0.0018 | best: 0.913413
+    step  300/3000 | loss: 0.927037 | cos: 0.0008 | best: 0.913413
+    step  400/3000 | loss: 0.926657 | cos: 0.0003 | best: 0.913413
+    step  500/3000 | loss: 0.926590 | cos: 0.0016 | best: 0.913413
+    step  600/3000 | loss: 0.927028 | cos: -0.0009 | best: 0.913413
+    step  700/3000 | loss: 0.927411 | cos: 0.0014 | best: 0.913413
+    step  800/3000 | loss: 0.925877 | cos: -0.0005 | best: 0.911514
+    step  900/3000 | loss: 0.925640 | cos: 0.0029 | best: 0.911514
+    step 1000/3000 | loss: 0.926367 | cos: 0.0052 | best: 0.911514
+    step 1100/3000 | loss: 0.924751 | cos: 0.0027 | best: 0.911514
+    step 1200/3000 | loss: 0.924753 | cos: 0.0041 | best: 0.911514
+    step 1300/3000 | loss: 0.924899 | cos: 0.0038 | best: 0.911514
+    step 1400/3000 | loss: 0.925023 | cos: 0.0077 | best: 0.910648
+    step 1500/3000 | loss: 0.923465 | cos: 0.0053 | best: 0.910648
+    step 1600/3000 | loss: 0.924108 | cos: 0.0078 | best: 0.909369
+    step 1700/3000 | loss: 0.923165 | cos: 0.0112 | best: 0.906809
+    step 1800/3000 | loss: 0.921941 | cos: 0.0124 | best: 0.906216
+    step 1900/3000 | loss: 0.921446 | cos: 0.0123 | best: 0.906216
+    step 2000/3000 | loss: 0.922368 | cos: 0.0104 | best: 0.906216
+    step 2100/3000 | loss: 0.921805 | cos: 0.0057 | best: 0.906216
+    step 2200/3000 | loss: 0.921789 | cos: 0.0018 | best: 0.906216
+    step 2300/3000 | loss: 0.920176 | cos: 0.0129 | best: 0.906216
+    step 2400/3000 | loss: 0.917197 | cos: 0.0163 | best: 0.905729
+    step 2500/3000 | loss: 0.913031 | cos: 0.0279 | best: 0.890157
+    step 2600/3000 | loss: 0.911322 | cos: 0.0264 | best: 0.890157
+    step 2700/3000 | loss: 0.911484 | cos: 0.0443 | best: 0.890157
+    step 2800/3000 | loss: 0.910246 | cos: 0.0243 | best: 0.886516
+    step 2900/3000 | loss: 0.910030 | cos: 0.0132 | best: 0.886516
+    step 3000/3000 | loss: 0.909990 | cos: 0.0226 | best: 0.886516
 Layer 21 D=256 3000 steps
 wandb: WARNING Tried to log to step 1 that is less than the current step 3002. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 2 that is less than the current step 3002. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
@@ -6076,36 +6076,36 @@ wandb: WARNING Tried to log to step 2999 that is less than the current step 3002
 wandb: WARNING Tried to log to step 3000 that is less than the current step 3002. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
   DSA layer 21: loaded 6/6 weight groups
   Trainable params: 13,420,336
-    step  100/3000 | loss: 0.878504 | cos: 0.0007 | best: 0.868011
-    step  200/3000 | loss: 0.876993 | cos: -0.0018 | best: 0.868011
-    step  300/3000 | loss: 0.878544 | cos: -0.0031 | best: 0.868011
-    step  400/3000 | loss: 0.878760 | cos: 0.0034 | best: 0.868011
-    step  500/3000 | loss: 0.879508 | cos: -0.0019 | best: 0.868011
-    step  600/3000 | loss: 0.877558 | cos: 0.0043 | best: 0.866630
-    step  700/3000 | loss: 0.878506 | cos: 0.0011 | best: 0.866630
-    step  800/3000 | loss: 0.877741 | cos: 0.0013 | best: 0.866630
-    step  900/3000 | loss: 0.877844 | cos: 0.0022 | best: 0.866630
-    step 1000/3000 | loss: 0.876581 | cos: -0.0004 | best: 0.859723
-    step 1100/3000 | loss: 0.876256 | cos: 0.0024 | best: 0.859403
-    step 1200/3000 | loss: 0.877915 | cos: 0.0036 | best: 0.859403
-    step 1300/3000 | loss: 0.875944 | cos: 0.0075 | best: 0.859403
-    step 1400/3000 | loss: 0.874303 | cos: 0.0064 | best: 0.859403
-    step 1500/3000 | loss: 0.874086 | cos: 0.0009 | best: 0.859403
-    step 1600/3000 | loss: 0.874162 | cos: 0.0012 | best: 0.859137
-    step 1700/3000 | loss: 0.872768 | cos: 0.0085 | best: 0.857938
-    step 1800/3000 | loss: 0.871753 | cos: 0.0061 | best: 0.857938
-    step 1900/3000 | loss: 0.872422 | cos: 0.0075 | best: 0.857938
-    step 2000/3000 | loss: 0.870585 | cos: 0.0145 | best: 0.857938
-    step 2100/3000 | loss: 0.871140 | cos: 0.0221 | best: 0.857938
-    step 2200/3000 | loss: 0.871364 | cos: 0.0126 | best: 0.857938
-    step 2300/3000 | loss: 0.870869 | cos: 0.0163 | best: 0.855454
-    step 2400/3000 | loss: 0.866326 | cos: 0.0230 | best: 0.846577
-    step 2500/3000 | loss: 0.865412 | cos: 0.0081 | best: 0.842752
-    step 2600/3000 | loss: 0.861193 | cos: 0.0260 | best: 0.842752
-    step 2700/3000 | loss: 0.861797 | cos: 0.0243 | best: 0.842752
-    step 2800/3000 | loss: 0.862044 | cos: 0.0321 | best: 0.840896
-    step 2900/3000 | loss: 0.858991 | cos: 0.0213 | best: 0.840896
-    step 3000/3000 | loss: 0.861463 | cos: 0.0603 | best: 0.840896
+    step  100/3000 | loss: 0.878504 | cos: 0.0021 | best: 0.868726
+    step  200/3000 | loss: 0.877571 | cos: -0.0002 | best: 0.868690
+    step  300/3000 | loss: 0.878711 | cos: -0.0017 | best: 0.867109
+    step  400/3000 | loss: 0.878309 | cos: 0.0005 | best: 0.867109
+    step  500/3000 | loss: 0.878833 | cos: 0.0020 | best: 0.864853
+    step  600/3000 | loss: 0.877311 | cos: 0.0009 | best: 0.864853
+    step  700/3000 | loss: 0.877933 | cos: 0.0020 | best: 0.864853
+    step  800/3000 | loss: 0.877430 | cos: 0.0064 | best: 0.864853
+    step  900/3000 | loss: 0.877305 | cos: 0.0021 | best: 0.864853
+    step 1000/3000 | loss: 0.876722 | cos: -0.0010 | best: 0.864853
+    step 1100/3000 | loss: 0.877034 | cos: 0.0015 | best: 0.860194
+    step 1200/3000 | loss: 0.876415 | cos: 0.0007 | best: 0.860194
+    step 1300/3000 | loss: 0.876189 | cos: 0.0041 | best: 0.860194
+    step 1400/3000 | loss: 0.875792 | cos: 0.0029 | best: 0.860194
+    step 1500/3000 | loss: 0.875348 | cos: 0.0073 | best: 0.860194
+    step 1600/3000 | loss: 0.873281 | cos: 0.0107 | best: 0.860194
+    step 1700/3000 | loss: 0.872672 | cos: 0.0145 | best: 0.859041
+    step 1800/3000 | loss: 0.872624 | cos: 0.0098 | best: 0.859041
+    step 1900/3000 | loss: 0.872465 | cos: 0.0124 | best: 0.858446
+    step 2000/3000 | loss: 0.870218 | cos: 0.0142 | best: 0.858445
+    step 2100/3000 | loss: 0.872471 | cos: 0.0089 | best: 0.857287
+    step 2200/3000 | loss: 0.871374 | cos: 0.0071 | best: 0.857287
+    step 2300/3000 | loss: 0.871109 | cos: 0.0127 | best: 0.855413
+    step 2400/3000 | loss: 0.866939 | cos: 0.0280 | best: 0.851214
+    step 2500/3000 | loss: 0.864751 | cos: 0.0412 | best: 0.846857
+    step 2600/3000 | loss: 0.862270 | cos: 0.0269 | best: 0.846857
+    step 2700/3000 | loss: 0.862423 | cos: 0.0279 | best: 0.843467
+    step 2800/3000 | loss: 0.862153 | cos: 0.0268 | best: 0.843467
+    step 2900/3000 | loss: 0.861567 | cos: 0.0280 | best: 0.843467
+    step 3000/3000 | loss: 0.861421 | cos: 0.0237 | best: 0.836735
 Layer 30 D=512 4000 steps
 wandb: WARNING Tried to log to step 1 that is less than the current step 3003. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 2 that is less than the current step 3003. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
@@ -9111,46 +9111,46 @@ wandb: WARNING Tried to log to step 3001 that is less than the current step 3003
 wandb: WARNING Tried to log to step 3002 that is less than the current step 3003. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
   DSA layer 30: loaded 6/6 weight groups
   Trainable params: 14,207,024
-    step  100/4000 | loss: 1.092423 | cos: 0.0025 | best: 1.077083
-    step  200/4000 | loss: 1.090788 | cos: 0.0009 | best: 1.071911
-    step  300/4000 | loss: 1.090195 | cos: 0.0001 | best: 1.071911
-    step  400/4000 | loss: 1.089500 | cos: 0.0037 | best: 1.071911
-    step  500/4000 | loss: 1.089875 | cos: 0.0022 | best: 1.070798
-    step  600/4000 | loss: 1.088525 | cos: 0.0043 | best: 1.068745
-    step  700/4000 | loss: 1.088628 | cos: 0.0023 | best: 1.068745
-    step  800/4000 | loss: 1.086575 | cos: 0.0095 | best: 1.068745
-    step  900/4000 | loss: 1.087402 | cos: 0.0049 | best: 1.068745
-    step 1000/4000 | loss: 1.088778 | cos: 0.0089 | best: 1.068745
-    step 1100/4000 | loss: 1.086639 | cos: 0.0065 | best: 1.068745
-    step 1200/4000 | loss: 1.080953 | cos: 0.0108 | best: 1.068745
-    step 1300/4000 | loss: 1.075123 | cos: 0.0342 | best: 1.063144
-    step 1400/4000 | loss: 1.068685 | cos: 0.0458 | best: 1.050826
-    step 1500/4000 | loss: 1.066631 | cos: 0.0466 | best: 1.048160
-    step 1600/4000 | loss: 1.065708 | cos: 0.0487 | best: 1.048160
-    step 1700/4000 | loss: 1.062306 | cos: 0.0508 | best: 1.040600
-    step 1800/4000 | loss: 1.062245 | cos: 0.0498 | best: 1.040600
-    step 1900/4000 | loss: 1.062207 | cos: 0.0520 | best: 1.036558
-    step 2000/4000 | loss: 1.061558 | cos: 0.0553 | best: 1.036558
-    step 2100/4000 | loss: 1.061974 | cos: 0.0594 | best: 1.036558
-    step 2200/4000 | loss: 1.061541 | cos: 0.0607 | best: 1.036558
-    step 2300/4000 | loss: 1.059645 | cos: 0.0595 | best: 1.036558
-    step 2400/4000 | loss: 1.058138 | cos: 0.0549 | best: 1.036558
-    step 2500/4000 | loss: 1.059243 | cos: 0.0687 | best: 1.036558
-    step 2600/4000 | loss: 1.059394 | cos: 0.0500 | best: 1.034485
-    step 2700/4000 | loss: 1.059684 | cos: 0.0621 | best: 1.034485
-    step 2800/4000 | loss: 1.057895 | cos: 0.0691 | best: 1.033974
-    step 2900/4000 | loss: 1.058553 | cos: 0.0610 | best: 1.033974
-    step 3000/4000 | loss: 1.058343 | cos: 0.0624 | best: 1.033974
-    step 3100/4000 | loss: 1.058885 | cos: 0.0560 | best: 1.033974
-    step 3200/4000 | loss: 1.058219 | cos: 0.0672 | best: 1.031082
-    step 3300/4000 | loss: 1.057223 | cos: 0.0670 | best: 1.031082
-    step 3400/4000 | loss: 1.056407 | cos: 0.0565 | best: 1.031082
-    step 3500/4000 | loss: 1.054603 | cos: 0.0722 | best: 1.026880
-    step 3600/4000 | loss: 1.056255 | cos: 0.0696 | best: 1.026880
-    step 3700/4000 | loss: 1.054748 | cos: 0.0782 | best: 1.026880
-    step 3800/4000 | loss: 1.055620 | cos: 0.0730 | best: 1.026880
-    step 3900/4000 | loss: 1.051954 | cos: 0.0720 | best: 1.026880
-    step 4000/4000 | loss: 1.053545 | cos: 0.0748 | best: 1.026113
+    step  100/4000 | loss: 1.093199 | cos: -0.0008 | best: 1.076989
+    step  200/4000 | loss: 1.090080 | cos: 0.0048 | best: 1.075671
+    step  300/4000 | loss: 1.090387 | cos: 0.0047 | best: 1.072843
+    step  400/4000 | loss: 1.090162 | cos: 0.0062 | best: 1.072843
+    step  500/4000 | loss: 1.089977 | cos: 0.0059 | best: 1.058979
+    step  600/4000 | loss: 1.088492 | cos: 0.0044 | best: 1.058979
+    step  700/4000 | loss: 1.088183 | cos: 0.0059 | best: 1.058979
+    step  800/4000 | loss: 1.088280 | cos: 0.0016 | best: 1.058979
+    step  900/4000 | loss: 1.087946 | cos: 0.0065 | best: 1.058979
+    step 1000/4000 | loss: 1.087705 | cos: 0.0062 | best: 1.058979
+    step 1100/4000 | loss: 1.083146 | cos: 0.0136 | best: 1.058979
+    step 1200/4000 | loss: 1.080821 | cos: 0.0162 | best: 1.058979
+    step 1300/4000 | loss: 1.073943 | cos: 0.0374 | best: 1.055518
+    step 1400/4000 | loss: 1.067609 | cos: 0.0475 | best: 1.054917
+    step 1500/4000 | loss: 1.065902 | cos: 0.0534 | best: 1.048011
+    step 1600/4000 | loss: 1.064147 | cos: 0.0611 | best: 1.048011
+    step 1700/4000 | loss: 1.063319 | cos: 0.0446 | best: 1.048011
+    step 1800/4000 | loss: 1.062074 | cos: 0.0709 | best: 1.042364
+    step 1900/4000 | loss: 1.063088 | cos: 0.0525 | best: 1.042364
+    step 2000/4000 | loss: 1.061757 | cos: 0.0630 | best: 1.042364
+    step 2100/4000 | loss: 1.059048 | cos: 0.0535 | best: 1.042364
+    step 2200/4000 | loss: 1.059988 | cos: 0.0506 | best: 1.038387
+    step 2300/4000 | loss: 1.060674 | cos: 0.0657 | best: 1.038387
+    step 2400/4000 | loss: 1.060364 | cos: 0.0608 | best: 1.038387
+    step 2500/4000 | loss: 1.060623 | cos: 0.0494 | best: 1.037305
+    step 2600/4000 | loss: 1.059995 | cos: 0.0682 | best: 1.037305
+    step 2700/4000 | loss: 1.060191 | cos: 0.0620 | best: 1.031950
+    step 2800/4000 | loss: 1.058741 | cos: 0.0659 | best: 1.031391
+    step 2900/4000 | loss: 1.060392 | cos: 0.0522 | best: 1.031391
+    step 3000/4000 | loss: 1.060219 | cos: 0.0672 | best: 1.031391
+    step 3100/4000 | loss: 1.058966 | cos: 0.0616 | best: 1.031391
+    step 3200/4000 | loss: 1.059816 | cos: 0.0547 | best: 1.031391
+    step 3300/4000 | loss: 1.057898 | cos: 0.0567 | best: 1.031391
+    step 3400/4000 | loss: 1.056029 | cos: 0.0616 | best: 1.031391
+    step 3500/4000 | loss: 1.056945 | cos: 0.0610 | best: 1.031391
+    step 3600/4000 | loss: 1.057069 | cos: 0.0725 | best: 1.031391
+    step 3700/4000 | loss: 1.055314 | cos: 0.0695 | best: 1.027442
+    step 3800/4000 | loss: 1.056719 | cos: 0.0738 | best: 1.027442
+    step 3900/4000 | loss: 1.053328 | cos: 0.0591 | best: 1.027442
+    step 4000/4000 | loss: 1.052996 | cos: 0.0776 | best: 1.027442
 Layer 39 D=512 4000 steps
 wandb: WARNING Tried to log to step 1 that is less than the current step 4001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 2 that is less than the current step 4001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
@@ -13154,46 +13154,46 @@ wandb: WARNING Tried to log to step 3999 that is less than the current step 4001
 wandb: WARNING Tried to log to step 4000 that is less than the current step 4001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
   DSA layer 39: loaded 6/6 weight groups
   Trainable params: 14,207,024
-    step  100/4000 | loss: 1.189367 | cos: 0.0023 | best: 1.177550
-    step  200/4000 | loss: 1.188555 | cos: -0.0013 | best: 1.168499
-    step  300/4000 | loss: 1.191308 | cos: -0.0007 | best: 1.168499
-    step  400/4000 | loss: 1.188142 | cos: -0.0023 | best: 1.165034
-    step  500/4000 | loss: 1.189599 | cos: -0.0010 | best: 1.165034
-    step  600/4000 | loss: 1.187891 | cos: 0.0006 | best: 1.165034
-    step  700/4000 | loss: 1.189352 | cos: 0.0008 | best: 1.161662
-    step  800/4000 | loss: 1.186656 | cos: -0.0022 | best: 1.161662
-    step  900/4000 | loss: 1.187512 | cos: -0.0026 | best: 1.161662
-    step 1000/4000 | loss: 1.188261 | cos: 0.0044 | best: 1.161662
-    step 1100/4000 | loss: 1.189041 | cos: 0.0039 | best: 1.161662
-    step 1200/4000 | loss: 1.189917 | cos: 0.0008 | best: 1.161662
-    step 1300/4000 | loss: 1.186899 | cos: 0.0019 | best: 1.161662
-    step 1400/4000 | loss: 1.187142 | cos: -0.0033 | best: 1.160260
-    step 1500/4000 | loss: 1.187262 | cos: -0.0025 | best: 1.160260
-    step 1600/4000 | loss: 1.188116 | cos: 0.0047 | best: 1.160260
-    step 1700/4000 | loss: 1.187383 | cos: -0.0041 | best: 1.160260
-    step 1800/4000 | loss: 1.187233 | cos: 0.0032 | best: 1.160260
-    step 1900/4000 | loss: 1.187097 | cos: 0.0009 | best: 1.160260
-    step 2000/4000 | loss: 1.187475 | cos: 0.0030 | best: 1.160260
-    step 2100/4000 | loss: 1.188548 | cos: 0.0039 | best: 1.160260
-    step 2200/4000 | loss: 1.187839 | cos: -0.0019 | best: 1.160260
-    step 2300/4000 | loss: 1.186897 | cos: 0.0027 | best: 1.160260
-    step 2400/4000 | loss: 1.188856 | cos: -0.0009 | best: 1.160260
-    step 2500/4000 | loss: 1.185708 | cos: -0.0000 | best: 1.160260
-    step 2600/4000 | loss: 1.187161 | cos: 0.0020 | best: 1.160260
-    step 2700/4000 | loss: 1.188005 | cos: -0.0008 | best: 1.160260
-    step 2800/4000 | loss: 1.186853 | cos: 0.0014 | best: 1.160260
-    step 2900/4000 | loss: 1.186755 | cos: 0.0033 | best: 1.160260
-    step 3000/4000 | loss: 1.186356 | cos: 0.0017 | best: 1.160260
-    step 3100/4000 | loss: 1.187298 | cos: -0.0003 | best: 1.160260
-    step 3200/4000 | loss: 1.187451 | cos: -0.0004 | best: 1.160260
-    step 3300/4000 | loss: 1.186136 | cos: -0.0003 | best: 1.160260
-    step 3400/4000 | loss: 1.187337 | cos: -0.0005 | best: 1.160260
-    step 3500/4000 | loss: 1.186638 | cos: -0.0023 | best: 1.160260
-    step 3600/4000 | loss: 1.186319 | cos: 0.0043 | best: 1.160260
-    step 3700/4000 | loss: 1.185926 | cos: 0.0050 | best: 1.160260
-    step 3800/4000 | loss: 1.186128 | cos: -0.0006 | best: 1.160260
-    step 3900/4000 | loss: 1.187305 | cos: -0.0027 | best: 1.160260
-    step 4000/4000 | loss: 1.186527 | cos: 0.0030 | best: 1.160260
+    step  100/4000 | loss: 1.189530 | cos: -0.0009 | best: 1.175765
+    step  200/4000 | loss: 1.190966 | cos: -0.0006 | best: 1.167773
+    step  300/4000 | loss: 1.189970 | cos: -0.0001 | best: 1.167773
+    step  400/4000 | loss: 1.189982 | cos: 0.0026 | best: 1.167773
+    step  500/4000 | loss: 1.186708 | cos: 0.0020 | best: 1.164130
+    step  600/4000 | loss: 1.189771 | cos: 0.0009 | best: 1.164130
+    step  700/4000 | loss: 1.187574 | cos: -0.0010 | best: 1.164130
+    step  800/4000 | loss: 1.186795 | cos: 0.0006 | best: 1.164130
+    step  900/4000 | loss: 1.188375 | cos: 0.0003 | best: 1.164130
+    step 1000/4000 | loss: 1.188624 | cos: 0.0011 | best: 1.164130
+    step 1100/4000 | loss: 1.189389 | cos: 0.0007 | best: 1.162460
+    step 1200/4000 | loss: 1.187690 | cos: -0.0015 | best: 1.162460
+    step 1300/4000 | loss: 1.188661 | cos: 0.0006 | best: 1.162460
+    step 1400/4000 | loss: 1.187432 | cos: 0.0033 | best: 1.162460
+    step 1500/4000 | loss: 1.188465 | cos: -0.0005 | best: 1.162460
+    step 1600/4000 | loss: 1.188574 | cos: -0.0046 | best: 1.162460
+    step 1700/4000 | loss: 1.187216 | cos: 0.0004 | best: 1.162460
+    step 1800/4000 | loss: 1.187834 | cos: 0.0026 | best: 1.162460
+    step 1900/4000 | loss: 1.188190 | cos: -0.0010 | best: 1.162460
+    step 2000/4000 | loss: 1.187511 | cos: 0.0041 | best: 1.162460
+    step 2100/4000 | loss: 1.187518 | cos: 0.0044 | best: 1.162460
+    step 2200/4000 | loss: 1.187461 | cos: -0.0008 | best: 1.162460
+    step 2300/4000 | loss: 1.185038 | cos: -0.0003 | best: 1.162460
+    step 2400/4000 | loss: 1.187321 | cos: 0.0024 | best: 1.162460
+    step 2500/4000 | loss: 1.188759 | cos: 0.0016 | best: 1.162460
+    step 2600/4000 | loss: 1.186590 | cos: -0.0003 | best: 1.162460
+    step 2700/4000 | loss: 1.189053 | cos: -0.0030 | best: 1.162460
+    step 2800/4000 | loss: 1.186075 | cos: 0.0013 | best: 1.162460
+    step 2900/4000 | loss: 1.185890 | cos: 0.0015 | best: 1.162460
+    step 3000/4000 | loss: 1.187907 | cos: -0.0025 | best: 1.162460
+    step 3100/4000 | loss: 1.187936 | cos: 0.0036 | best: 1.162460
+    step 3200/4000 | loss: 1.187271 | cos: 0.0009 | best: 1.161218
+    step 3300/4000 | loss: 1.185225 | cos: 0.0026 | best: 1.150159
+    step 3400/4000 | loss: 1.185541 | cos: -0.0016 | best: 1.150159
+    step 3500/4000 | loss: 1.185816 | cos: 0.0044 | best: 1.150159
+    step 3600/4000 | loss: 1.186410 | cos: 0.0034 | best: 1.150159
+    step 3700/4000 | loss: 1.186487 | cos: -0.0022 | best: 1.150159
+    step 3800/4000 | loss: 1.184990 | cos: -0.0019 | best: 1.150159
+    step 3900/4000 | loss: 1.186100 | cos: -0.0040 | best: 1.150159
+    step 4000/4000 | loss: 1.186374 | cos: -0.0023 | best: 1.150159
 Layer 48 D=512 4000 steps
 wandb: WARNING Tried to log to step 1 that is less than the current step 4002. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 2 that is less than the current step 4002. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
@@ -17197,46 +17197,46 @@ wandb: WARNING Tried to log to step 3999 that is less than the current step 4002
 wandb: WARNING Tried to log to step 4000 that is less than the current step 4002. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
   DSA layer 48: loaded 6/6 weight groups
   Trainable params: 14,207,024
-    step  100/4000 | loss: 1.438579 | cos: -0.0017 | best: 1.416554
-    step  200/4000 | loss: 1.434636 | cos: 0.0001 | best: 1.416554
-    step  300/4000 | loss: 1.433831 | cos: -0.0003 | best: 1.411675
-    step  400/4000 | loss: 1.432858 | cos: 0.0032 | best: 1.410387
-    step  500/4000 | loss: 1.433344 | cos: 0.0020 | best: 1.409285
-    step  600/4000 | loss: 1.433019 | cos: 0.0002 | best: 1.409285
-    step  700/4000 | loss: 1.435394 | cos: 0.0023 | best: 1.409285
-    step  800/4000 | loss: 1.433100 | cos: 0.0029 | best: 1.409285
-    step  900/4000 | loss: 1.434402 | cos: -0.0009 | best: 1.409285
-    step 1000/4000 | loss: 1.432456 | cos: 0.0006 | best: 1.409285
-    step 1100/4000 | loss: 1.432622 | cos: 0.0026 | best: 1.409285
-    step 1200/4000 | loss: 1.432646 | cos: 0.0008 | best: 1.409285
-    step 1300/4000 | loss: 1.433084 | cos: -0.0010 | best: 1.409285
-    step 1400/4000 | loss: 1.432811 | cos: 0.0025 | best: 1.409285
-    step 1500/4000 | loss: 1.434200 | cos: 0.0015 | best: 1.409285
-    step 1600/4000 | loss: 1.432903 | cos: 0.0005 | best: 1.409285
-    step 1700/4000 | loss: 1.432116 | cos: -0.0009 | best: 1.409285
-    step 1800/4000 | loss: 1.431687 | cos: 0.0013 | best: 1.408645
-    step 1900/4000 | loss: 1.431658 | cos: -0.0019 | best: 1.408645
-    step 2000/4000 | loss: 1.430736 | cos: -0.0005 | best: 1.404924
-    step 2100/4000 | loss: 1.432354 | cos: 0.0012 | best: 1.398517
-    step 2200/4000 | loss: 1.431102 | cos: -0.0035 | best: 1.398517
-    step 2300/4000 | loss: 1.433653 | cos: 0.0010 | best: 1.398517
-    step 2400/4000 | loss: 1.434713 | cos: 0.0026 | best: 1.398517
-    step 2500/4000 | loss: 1.431098 | cos: -0.0017 | best: 1.398517
-    step 2600/4000 | loss: 1.433812 | cos: 0.0006 | best: 1.398517
-    step 2700/4000 | loss: 1.431040 | cos: -0.0005 | best: 1.398517
-    step 2800/4000 | loss: 1.431996 | cos: 0.0004 | best: 1.398517
-    step 2900/4000 | loss: 1.433305 | cos: -0.0019 | best: 1.398517
-    step 3000/4000 | loss: 1.433055 | cos: 0.0018 | best: 1.398517
-    step 3100/4000 | loss: 1.434458 | cos: 0.0001 | best: 1.398517
-    step 3200/4000 | loss: 1.431974 | cos: 0.0005 | best: 1.398517
-    step 3300/4000 | loss: 1.434434 | cos: -0.0021 | best: 1.398517
-    step 3400/4000 | loss: 1.432653 | cos: -0.0004 | best: 1.398517
-    step 3500/4000 | loss: 1.431816 | cos: -0.0003 | best: 1.398517
-    step 3600/4000 | loss: 1.434353 | cos: 0.0009 | best: 1.398517
-    step 3700/4000 | loss: 1.433051 | cos: -0.0005 | best: 1.398517
-    step 3800/4000 | loss: 1.432699 | cos: -0.0011 | best: 1.398517
-    step 3900/4000 | loss: 1.433380 | cos: 0.0012 | best: 1.398517
-    step 4000/4000 | loss: 1.434536 | cos: -0.0007 | best: 1.398517
+    step  100/4000 | loss: 1.436966 | cos: 0.0017 | best: 1.417741
+    step  200/4000 | loss: 1.434339 | cos: -0.0019 | best: 1.415880
+    step  300/4000 | loss: 1.435890 | cos: 0.0021 | best: 1.406314
+    step  400/4000 | loss: 1.432851 | cos: -0.0022 | best: 1.406314
+    step  500/4000 | loss: 1.432418 | cos: 0.0011 | best: 1.406314
+    step  600/4000 | loss: 1.431835 | cos: -0.0010 | best: 1.406314
+    step  700/4000 | loss: 1.433815 | cos: -0.0006 | best: 1.406314
+    step  800/4000 | loss: 1.432159 | cos: 0.0008 | best: 1.406314
+    step  900/4000 | loss: 1.433632 | cos: -0.0022 | best: 1.406314
+    step 1000/4000 | loss: 1.433921 | cos: -0.0003 | best: 1.406314
+    step 1100/4000 | loss: 1.433463 | cos: -0.0024 | best: 1.397254
+    step 1200/4000 | loss: 1.433204 | cos: 0.0004 | best: 1.397254
+    step 1300/4000 | loss: 1.434145 | cos: -0.0019 | best: 1.394270
+    step 1400/4000 | loss: 1.431686 | cos: 0.0008 | best: 1.394270
+    step 1500/4000 | loss: 1.432591 | cos: 0.0006 | best: 1.394270
+    step 1600/4000 | loss: 1.431721 | cos: -0.0014 | best: 1.394270
+    step 1700/4000 | loss: 1.434098 | cos: -0.0009 | best: 1.394270
+    step 1800/4000 | loss: 1.431343 | cos: 0.0002 | best: 1.394270
+    step 1900/4000 | loss: 1.433396 | cos: 0.0028 | best: 1.394270
+    step 2000/4000 | loss: 1.432345 | cos: -0.0030 | best: 1.394270
+    step 2100/4000 | loss: 1.431845 | cos: 0.0006 | best: 1.394270
+    step 2200/4000 | loss: 1.431283 | cos: 0.0008 | best: 1.394270
+    step 2300/4000 | loss: 1.432243 | cos: 0.0021 | best: 1.394270
+    step 2400/4000 | loss: 1.434096 | cos: -0.0038 | best: 1.394270
+    step 2500/4000 | loss: 1.431295 | cos: 0.0014 | best: 1.394270
+    step 2600/4000 | loss: 1.434000 | cos: 0.0021 | best: 1.394270
+    step 2700/4000 | loss: 1.431933 | cos: 0.0013 | best: 1.394270
+    step 2800/4000 | loss: 1.433238 | cos: 0.0020 | best: 1.394270
+    step 2900/4000 | loss: 1.434024 | cos: 0.0025 | best: 1.394270
+    step 3000/4000 | loss: 1.431650 | cos: 0.0030 | best: 1.394270
+    step 3100/4000 | loss: 1.432069 | cos: -0.0038 | best: 1.394270
+    step 3200/4000 | loss: 1.431248 | cos: 0.0013 | best: 1.394270
+    step 3300/4000 | loss: 1.435120 | cos: -0.0041 | best: 1.394270
+    step 3400/4000 | loss: 1.432419 | cos: 0.0015 | best: 1.394270
+    step 3500/4000 | loss: 1.432873 | cos: -0.0008 | best: 1.394270
+    step 3600/4000 | loss: 1.432975 | cos: 0.0005 | best: 1.394270
+    step 3700/4000 | loss: 1.431023 | cos: -0.0012 | best: 1.394270
+    step 3800/4000 | loss: 1.430815 | cos: 0.0010 | best: 1.394270
+    step 3900/4000 | loss: 1.433983 | cos: 0.0008 | best: 1.394270
+    step 4000/4000 | loss: 1.431621 | cos: -0.0020 | best: 1.394270
 Layer 57 D=1024 5000 steps
 wandb: WARNING Tried to log to step 1 that is less than the current step 4003. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 2 that is less than the current step 4003. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
@@ -21242,56 +21242,56 @@ wandb: WARNING Tried to log to step 4001 that is less than the current step 4003
 wandb: WARNING Tried to log to step 4002 that is less than the current step 4003. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
   DSA layer 57: loaded 6/6 weight groups
   Trainable params: 15,780,400
-    step  100/5000 | loss: 2.945835 | cos: -0.0034 | best: 2.853307
-    step  200/5000 | loss: 2.942009 | cos: -0.0011 | best: 2.853307
-    step  300/5000 | loss: 2.942874 | cos: 0.0022 | best: 2.853307
-    step  400/5000 | loss: 2.941973 | cos: 0.0003 | best: 2.853307
-    step  500/5000 | loss: 2.946774 | cos: 0.0030 | best: 2.853307
-    step  600/5000 | loss: 2.939449 | cos: 0.0045 | best: 2.853307
-    step  700/5000 | loss: 2.936552 | cos: 0.0024 | best: 2.853307
-    step  800/5000 | loss: 2.946205 | cos: 0.0021 | best: 2.853307
-    step  900/5000 | loss: 2.936261 | cos: 0.0001 | best: 2.853307
-    step 1000/5000 | loss: 2.940760 | cos: 0.0011 | best: 2.853307
-    step 1100/5000 | loss: 2.941384 | cos: -0.0008 | best: 2.853307
-    step 1200/5000 | loss: 2.945908 | cos: -0.0019 | best: 2.853307
-    step 1300/5000 | loss: 2.944712 | cos: 0.0015 | best: 2.853307
-    step 1400/5000 | loss: 2.940272 | cos: -0.0022 | best: 2.836931
-    step 1500/5000 | loss: 2.942776 | cos: 0.0009 | best: 2.836931
-    step 1600/5000 | loss: 2.947115 | cos: -0.0008 | best: 2.836931
-    step 1700/5000 | loss: 2.944160 | cos: 0.0032 | best: 2.836931
-    step 1800/5000 | loss: 2.935075 | cos: -0.0006 | best: 2.836931
-    step 1900/5000 | loss: 2.941385 | cos: -0.0028 | best: 2.836931
-    step 2000/5000 | loss: 2.935758 | cos: -0.0013 | best: 2.836931
-    step 2100/5000 | loss: 2.937042 | cos: 0.0075 | best: 2.836931
-    step 2200/5000 | loss: 2.939023 | cos: 0.0011 | best: 2.836931
-    step 2300/5000 | loss: 2.944609 | cos: -0.0020 | best: 2.836931
-    step 2400/5000 | loss: 2.943582 | cos: 0.0016 | best: 2.836931
-    step 2500/5000 | loss: 2.941851 | cos: 0.0005 | best: 2.836931
-    step 2600/5000 | loss: 2.938408 | cos: -0.0022 | best: 2.836931
-    step 2700/5000 | loss: 2.938523 | cos: 0.0008 | best: 2.836931
-    step 2800/5000 | loss: 2.939412 | cos: 0.0021 | best: 2.836931
-    step 2900/5000 | loss: 2.943849 | cos: 0.0013 | best: 2.836931
-    step 3000/5000 | loss: 2.941014 | cos: -0.0022 | best: 2.836931
-    step 3100/5000 | loss: 2.936484 | cos: 0.0029 | best: 2.836931
-    step 3200/5000 | loss: 2.946337 | cos: 0.0053 | best: 2.836931
-    step 3300/5000 | loss: 2.936220 | cos: 0.0023 | best: 2.836931
-    step 3400/5000 | loss: 2.936226 | cos: 0.0068 | best: 2.836931
-    step 3500/5000 | loss: 2.938987 | cos: 0.0038 | best: 2.836931
-    step 3600/5000 | loss: 2.942759 | cos: 0.0012 | best: 2.836931
-    step 3700/5000 | loss: 2.942896 | cos: 0.0013 | best: 2.836931
-    step 3800/5000 | loss: 2.950732 | cos: -0.0008 | best: 2.836931
-    step 3900/5000 | loss: 2.936109 | cos: 0.0017 | best: 2.836931
-    step 4000/5000 | loss: 2.939658 | cos: 0.0073 | best: 2.836931
-    step 4100/5000 | loss: 2.944362 | cos: 0.0066 | best: 2.836931
-    step 4200/5000 | loss: 2.934901 | cos: 0.0052 | best: 2.836931
-    step 4300/5000 | loss: 2.933775 | cos: 0.0164 | best: 2.836931
-    step 4400/5000 | loss: 2.936359 | cos: 0.0124 | best: 2.836931
-    step 4500/5000 | loss: 2.934563 | cos: -0.0000 | best: 2.836931
-    step 4600/5000 | loss: 2.938961 | cos: 0.0077 | best: 2.836931
-    step 4700/5000 | loss: 2.935310 | cos: 0.0104 | best: 2.836931
-    step 4800/5000 | loss: 2.931976 | cos: 0.0221 | best: 2.836931
-    step 4900/5000 | loss: 2.931286 | cos: 0.0167 | best: 2.836931
-    step 5000/5000 | loss: 2.934787 | cos: 0.0235 | best: 2.836931
+    step  100/5000 | loss: 2.944482 | cos: 0.0012 | best: 2.886390
+    step  200/5000 | loss: 2.940965 | cos: -0.0045 | best: 2.863016
+    step  300/5000 | loss: 2.942163 | cos: 0.0020 | best: 2.863016
+    step  400/5000 | loss: 2.941844 | cos: 0.0037 | best: 2.863016
+    step  500/5000 | loss: 2.947447 | cos: -0.0042 | best: 2.863016
+    step  600/5000 | loss: 2.939122 | cos: -0.0019 | best: 2.863016
+    step  700/5000 | loss: 2.947143 | cos: 0.0041 | best: 2.863016
+    step  800/5000 | loss: 2.937301 | cos: -0.0006 | best: 2.863016
+    step  900/5000 | loss: 2.943669 | cos: -0.0024 | best: 2.863016
+    step 1000/5000 | loss: 2.939523 | cos: -0.0022 | best: 2.861150
+    step 1100/5000 | loss: 2.940898 | cos: -0.0022 | best: 2.861150
+    step 1200/5000 | loss: 2.941866 | cos: 0.0007 | best: 2.861150
+    step 1300/5000 | loss: 2.947238 | cos: 0.0018 | best: 2.861150
+    step 1400/5000 | loss: 2.949236 | cos: -0.0007 | best: 2.861150
+    step 1500/5000 | loss: 2.940097 | cos: -0.0034 | best: 2.861150
+    step 1600/5000 | loss: 2.940920 | cos: -0.0010 | best: 2.861150
+    step 1700/5000 | loss: 2.942552 | cos: 0.0049 | best: 2.861150
+    step 1800/5000 | loss: 2.941023 | cos: -0.0049 | best: 2.861150
+    step 1900/5000 | loss: 2.944003 | cos: 0.0024 | best: 2.861150
+    step 2000/5000 | loss: 2.942204 | cos: 0.0026 | best: 2.861150
+    step 2100/5000 | loss: 2.941995 | cos: -0.0001 | best: 2.861150
+    step 2200/5000 | loss: 2.943454 | cos: -0.0006 | best: 2.861150
+    step 2300/5000 | loss: 2.936306 | cos: 0.0011 | best: 2.861150
+    step 2400/5000 | loss: 2.934932 | cos: 0.0044 | best: 2.850400
+    step 2500/5000 | loss: 2.939616 | cos: -0.0020 | best: 2.850400
+    step 2600/5000 | loss: 2.940601 | cos: 0.0057 | best: 2.850400
+    step 2700/5000 | loss: 2.936371 | cos: -0.0017 | best: 2.850400
+    step 2800/5000 | loss: 2.940684 | cos: 0.0031 | best: 2.850400
+    step 2900/5000 | loss: 2.943945 | cos: -0.0029 | best: 2.850400
+    step 3000/5000 | loss: 2.940920 | cos: 0.0020 | best: 2.850400
+    step 3100/5000 | loss: 2.940211 | cos: 0.0115 | best: 2.850400
+    step 3200/5000 | loss: 2.933167 | cos: 0.0027 | best: 2.850400
+    step 3300/5000 | loss: 2.941940 | cos: 0.0067 | best: 2.850400
+    step 3400/5000 | loss: 2.945497 | cos: -0.0007 | best: 2.850400
+    step 3500/5000 | loss: 2.937120 | cos: 0.0043 | best: 2.850400
+    step 3600/5000 | loss: 2.943432 | cos: 0.0016 | best: 2.850400
+    step 3700/5000 | loss: 2.945376 | cos: 0.0039 | best: 2.850400
+    step 3800/5000 | loss: 2.941980 | cos: 0.0042 | best: 2.850400
+    step 3900/5000 | loss: 2.941379 | cos: 0.0081 | best: 2.850400
+    step 4000/5000 | loss: 2.937665 | cos: 0.0027 | best: 2.850400
+    step 4100/5000 | loss: 2.933293 | cos: 0.0108 | best: 2.850400
+    step 4200/5000 | loss: 2.933551 | cos: 0.0218 | best: 2.850400
+    step 4300/5000 | loss: 2.934243 | cos: 0.0034 | best: 2.850400
+    step 4400/5000 | loss: 2.930294 | cos: 0.0050 | best: 2.850400
+    step 4500/5000 | loss: 2.935391 | cos: 0.0111 | best: 2.850400
+    step 4600/5000 | loss: 2.934829 | cos: 0.0108 | best: 2.850400
+    step 4700/5000 | loss: 2.927865 | cos: -0.0055 | best: 2.850400
+    step 4800/5000 | loss: 2.932280 | cos: 0.0014 | best: 2.850400
+    step 4900/5000 | loss: 2.933496 | cos: 0.0340 | best: 2.850400
+    step 5000/5000 | loss: 2.927391 | cos: 0.0279 | best: 2.825931
 Layer 64 D=1024 5000 steps
 wandb: WARNING Tried to log to step 1 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 2 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
@@ -25681,701 +25681,3 @@ wandb: WARNING Tried to log to step 4385 that is less than the current step 5001
 wandb: WARNING Tried to log to step 4386 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 4387 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
 wandb: WARNING Tried to log to step 4388 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4389 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4390 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4391 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4392 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4393 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4394 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4395 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4396 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4397 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4398 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4399 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4400 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4401 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4402 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4403 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4404 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4405 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4406 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4407 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4408 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4409 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4410 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4411 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4412 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4413 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4414 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4415 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4416 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4417 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4418 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4419 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4420 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4421 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4422 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4423 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4424 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4425 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4426 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4427 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4428 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4429 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4430 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4431 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4432 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4433 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4434 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4435 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4436 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4437 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4438 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4439 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4440 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4441 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4442 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4443 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4444 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4445 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4446 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4447 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4448 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4449 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4450 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4451 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4452 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4453 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4454 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4455 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4456 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4457 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4458 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4459 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4460 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4461 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4462 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4463 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4464 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4465 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4466 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4467 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4468 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4469 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4470 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4471 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4472 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4473 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4474 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4475 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4476 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4477 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4478 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4479 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4480 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4481 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4482 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4483 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4484 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4485 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4486 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4487 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4488 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4489 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4490 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4491 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4492 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4493 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4494 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4495 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4496 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4497 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4498 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4499 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4500 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4501 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4502 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4503 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4504 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4505 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4506 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4507 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4508 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4509 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4510 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4511 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4512 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4513 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4514 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4515 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4516 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4517 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4518 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4519 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4520 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4521 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4522 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4523 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4524 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4525 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4526 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4527 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4528 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4529 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4530 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4531 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4532 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4533 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4534 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4535 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4536 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4537 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4538 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4539 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4540 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4541 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4542 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4543 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4544 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4545 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4546 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4547 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4548 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4549 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4550 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4551 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4552 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4553 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4554 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4555 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4556 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4557 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4558 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4559 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4560 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4561 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4562 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4563 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4564 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4565 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4566 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4567 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4568 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4569 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4570 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4571 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4572 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4573 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4574 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4575 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4576 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4577 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4578 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4579 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4580 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4581 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4582 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4583 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4584 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4585 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4586 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4587 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4588 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4589 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4590 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4591 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4592 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4593 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4594 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4595 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4596 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4597 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4598 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4599 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4600 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4601 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4602 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4603 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4604 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4605 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4606 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4607 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4608 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4609 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4610 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4611 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4612 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4613 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4614 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4615 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4616 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4617 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4618 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4619 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4620 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4621 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4622 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4623 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4624 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4625 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4626 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4627 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4628 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4629 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4630 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4631 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4632 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4633 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4634 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4635 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4636 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4637 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4638 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4639 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4640 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4641 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4642 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4643 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4644 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4645 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4646 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4647 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4648 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4649 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4650 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4651 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4652 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4653 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4654 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4655 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4656 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4657 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4658 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4659 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4660 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4661 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4662 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4663 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4664 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4665 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4666 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4667 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4668 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4669 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4670 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4671 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4672 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4673 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4674 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4675 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4676 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4677 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4678 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4679 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4680 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4681 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4682 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4683 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4684 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4685 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4686 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4687 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4688 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4689 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4690 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4691 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4692 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4693 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4694 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4695 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4696 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4697 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4698 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4699 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4700 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4701 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4702 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4703 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4704 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4705 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4706 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4707 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4708 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4709 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4710 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4711 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4712 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4713 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4714 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4715 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4716 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4717 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4718 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4719 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4720 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4721 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4722 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4723 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4724 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4725 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4726 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4727 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4728 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4729 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4730 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4731 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4732 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4733 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4734 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4735 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4736 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4737 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4738 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4739 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4740 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4741 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4742 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4743 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4744 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4745 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4746 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4747 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4748 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4749 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4750 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4751 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4752 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4753 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4754 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4755 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4756 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4757 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4758 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4759 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4760 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4761 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4762 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4763 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4764 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4765 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4766 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4767 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4768 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4769 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4770 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4771 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4772 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4773 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4774 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4775 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4776 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4777 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4778 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4779 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4780 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4781 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4782 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4783 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4784 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4785 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4786 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4787 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4788 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4789 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4790 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4791 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4792 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4793 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4794 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4795 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4796 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4797 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4798 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4799 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4800 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4801 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4802 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4803 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4804 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4805 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4806 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4807 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4808 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4809 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4810 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4811 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4812 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4813 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4814 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4815 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4816 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4817 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4818 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4819 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4820 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4821 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4822 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4823 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4824 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4825 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4826 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4827 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4828 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4829 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4830 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4831 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4832 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4833 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4834 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4835 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4836 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4837 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4838 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4839 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4840 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4841 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4842 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4843 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4844 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4845 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4846 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4847 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4848 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4849 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4850 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4851 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4852 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4853 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4854 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4855 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4856 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4857 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4858 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4859 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4860 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4861 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4862 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4863 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4864 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4865 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4866 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4867 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4868 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4869 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4870 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4871 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4872 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4873 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4874 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4875 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4876 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4877 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4878 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4879 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4880 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4881 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4882 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4883 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4884 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4885 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4886 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4887 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4888 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4889 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4890 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4891 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4892 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4893 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4894 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4895 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4896 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4897 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4898 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4899 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4900 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4901 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4902 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4903 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4904 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4905 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4906 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4907 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4908 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4909 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4910 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4911 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4912 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4913 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4914 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4915 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4916 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4917 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4918 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4919 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4920 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4921 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4922 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4923 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4924 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4925 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4926 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4927 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4928 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4929 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4930 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4931 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4932 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4933 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4934 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4935 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4936 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4937 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4938 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4939 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4940 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4941 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4942 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4943 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4944 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4945 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4946 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4947 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4948 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4949 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4950 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4951 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4952 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4953 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4954 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4955 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4956 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4957 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4958 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4959 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4960 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4961 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4962 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4963 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4964 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4965 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4966 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4967 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4968 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4969 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4970 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4971 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4972 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4973 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4974 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4975 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4976 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4977 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4978 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4979 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4980 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4981 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4982 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4983 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4984 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4985 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4986 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4987 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4988 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4989 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4990 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4991 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4992 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4993 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4994 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4995 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4996 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4997 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4998 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 4999 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: WARNING Tried to log to step 5000 that is less than the current step 5001. Steps must be monotonically increasing, so this data will be ignored. See https://wandb.me/define-metric to log data out of order.
-wandb: updating run metadata
-wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
-wandb: uploading output.log
-wandb: 
-wandb: Run history:
-wandb: layer_05/best_loss ▁
-wandb:   layer_05/cos_sim ▄▃▂▄▃▃▂▃▃▁▂▄▂▂▂▃▃▄▃▁▃▁▂▃▃▃▃▄▃▄▃▄▃▄▅▄▄▅█▇
-wandb:      layer_05/done ▁
-wandb:      layer_05/loss ▄▅▅▆▂▆▅▆▂█▅▅▃▃▆▄▃▅▄▆▄▃▅▅▂▆▃▂▄▅▅▃▄▆▂▅▄▂▁▁
-wandb:       layer_05/mse ▅█▇▄█▇▅▁█▇▇▂▆▅▂▇▇▅▇▄▃▆▃▄▅▇▅▅▆▆▆▆█▅██▆▂▅▄
-wandb: layer_12/best_loss ▁
-wandb:      layer_12/done ▁
-wandb: layer_21/best_loss ▁
-wandb:      layer_21/done ▁
-wandb: layer_30/best_loss ▁
-wandb:                +15 ...
-wandb: 
-wandb: Run summary:
-wandb: layer_05/best_loss 0.92429
-wandb:   layer_05/cos_sim 0.01648
-wandb:      layer_05/done 1
-wandb:      layer_05/loss 0.94123
-wandb:       layer_05/mse 0.44947
-wandb: layer_12/best_loss 0.88864
-wandb:      layer_12/done 1
-wandb: layer_21/best_loss 0.8409
-wandb:      layer_21/done 1
-wandb: layer_30/best_loss 1.02611
-wandb:                +15 ...
-wandb: 
-wandb: 🚀 View run calib-auto at: https://forge.coreweave.com/wandb/p3-state-ai/p3-nemochonk/runs/84e4y6f5
-wandb: ⭐️ View project at: https://forge.coreweave.com/wandb/p3-state-ai/p3-nemochonk
-wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
-wandb: Find logs at: ./wandb/run-20261222_114932-84e4y6f5/logs
-  DSA layer 64: loaded 6/6 weight groups
-  Trainable params: 15,780,400
-    step  100/5000 | loss: 6.603684 | cos: 0.0041 | best: 6.490831
-    step  200/5000 | loss: 6.598063 | cos: -0.0042 | best: 6.445885
-    step  300/5000 | loss: 6.603849 | cos: -0.0011 | best: 6.445885
-    step  400/5000 | loss: 6.605993 | cos: -0.0011 | best: 6.426527
-    step  500/5000 | loss: 6.606712 | cos: -0.0034 | best: 6.426527
-    step  600/5000 | loss: 6.596621 | cos: -0.0004 | best: 6.426527
-    step  700/5000 | loss: 6.601344 | cos: -0.0019 | best: 6.426527
-    step  800/5000 | loss: 6.591087 | cos: 0.0009 | best: 6.404345
-    step  900/5000 | loss: 6.595408 | cos: 0.0003 | best: 6.404345
-    step 1000/5000 | loss: 6.590014 | cos: 0.0004 | best: 6.404345
-    step 1100/5000 | loss: 6.596095 | cos: 0.0001 | best: 6.404345
-    step 1200/5000 | loss: 6.595593 | cos: 0.0030 | best: 6.404345
-    step 1300/5000 | loss: 6.593446 | cos: -0.0006 | best: 6.399907
-    step 1400/5000 | loss: 6.596309 | cos: -0.0005 | best: 6.399907
-    step 1500/5000 | loss: 6.596776 | cos: 0.0040 | best: 6.399907
-    step 1600/5000 | loss: 6.579652 | cos: 0.0009 | best: 6.399907
-    step 1700/5000 | loss: 6.601264 | cos: -0.0003 | best: 6.399907
-    step 1800/5000 | loss: 6.593649 | cos: 0.0066 | best: 6.399907
-    step 1900/5000 | loss: 6.603901 | cos: -0.0029 | best: 6.399907
-    step 2000/5000 | loss: 6.601313 | cos: 0.0050 | best: 6.391616
-    step 2100/5000 | loss: 6.594308 | cos: 0.0032 | best: 6.391616
-    step 2200/5000 | loss: 6.598728 | cos: -0.0002 | best: 6.391616
-    step 2300/5000 | loss: 6.594713 | cos: 0.0004 | best: 6.391616
-    step 2400/5000 | loss: 6.592178 | cos: -0.0019 | best: 6.391616
-    step 2500/5000 | loss: 6.589859 | cos: 0.0022 | best: 6.391616
-    step 2600/5000 | loss: 6.602572 | cos: -0.0037 | best: 6.391616
-    step 2700/5000 | loss: 6.588556 | cos: -0.0130 | best: 6.391616
-    step 2800/5000 | loss: 6.587016 | cos: 0.0025 | best: 6.391616
-    step 2900/5000 | loss: 6.583065 | cos: 0.0003 | best: 6.382087
-    step 3000/5000 | loss: 6.593251 | cos: -0.0019 | best: 6.382087
-    step 3100/5000 | loss: 6.590538 | cos: 0.0030 | best: 6.382087
-    step 3200/5000 | loss: 6.591287 | cos: 0.0044 | best: 6.382087
-    step 3300/5000 | loss: 6.599264 | cos: 0.0030 | best: 6.382087
-    step 3400/5000 | loss: 6.609449 | cos: -0.0005 | best: 6.382087
-    step 3500/5000 | loss: 6.583499 | cos: -0.0039 | best: 6.382087
-    step 3600/5000 | loss: 6.597028 | cos: -0.0023 | best: 6.382087
-    step 3700/5000 | loss: 6.602415 | cos: 0.0126 | best: 6.382087
-    step 3800/5000 | loss: 6.595735 | cos: 0.0072 | best: 6.382087
-    step 3900/5000 | loss: 6.589725 | cos: 0.0024 | best: 6.382087
-    step 4000/5000 | loss: 6.596798 | cos: 0.0066 | best: 6.382087
-    step 4100/5000 | loss: 6.598594 | cos: -0.0058 | best: 6.382087
-    step 4200/5000 | loss: 6.594710 | cos: -0.0027 | best: 6.382087
-    step 4300/5000 | loss: 6.605213 | cos: -0.0061 | best: 6.382087
-    step 4400/5000 | loss: 6.594745 | cos: -0.0047 | best: 6.377079
-    step 4500/5000 | loss: 6.603365 | cos: 0.0081 | best: 6.377079
-    step 4600/5000 | loss: 6.598169 | cos: 0.0031 | best: 6.377079
-    step 4700/5000 | loss: 6.591581 | cos: -0.0081 | best: 6.377079
-    step 4800/5000 | loss: 6.592225 | cos: 0.0162 | best: 6.377079
-    step 4900/5000 | loss: 6.589482 | cos: -0.0200 | best: 6.377079
-    step 5000/5000 | loss: 6.586448 | cos: 0.0064 | best: 6.377079
