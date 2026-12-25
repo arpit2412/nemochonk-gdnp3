@@ -341,3 +341,70 @@ ds = load_dataset('allenai/dolma2', split='train', streaming=True)
 ---
 
 *Plan written 2026-12-22. Based on P3State-official, p3-apple-silicon, and P3-vllm research. All dimensions verified against existing P3 checkpoints and MacBook MPS profiling data.*
+
+---
+
+## 11. GPU Training Estimates (added per request)
+
+### 11.1 Throughput estimates by GPU count
+
+GDNP3 linear attention avoids the O(n²) softmax bottleneck. Chunked recurrence (from the NVIDIA GDP kernels in vLLM/TransformerEngine) parallelizes over chunks, giving competitive throughput. Conservative estimates for a 1.7B model:
+
+| GPU config | Tokens/sec | vs MPS | Notes |
+|---|---|---|---|
+| M5 Max MPS (baseline) | 480 | 1× | MacBook, only for prototyping |
+| **1× H100 SXM** | **30,000** | **62×** | Best cost-efficiency |
+| **2× H100** | **55,000** | **115×** | FSDP, near-linear scaling at 2 GPUs |
+| **4× H100** | **95,000** | **198×** | Diminishing returns beyond 4 |
+| **8× H100** | **150,000** | **313×** | Communication overhead grows |
+
+Basis: OLMo-1B benchmarks on H100 (~28K tok/s for softmax attention with 1B params). GDNP3 is faster than softmax at long sequences (O(L) vs O(L²)), so we up-rate slightly.
+
+### 11.2 Training time vs token budget
+
+#### 10B tokens (sufficient for convergence)
+
+| GPUs | Time | Cost (RunPod spot) |
+|---|---|---|
+| 1× H100 | **3.9 days** | **$280** |
+| 2× H100 | **2.1 days** | **$301** |
+| 4× H100 | **1.2 days** | **$345** |
+| 8× H100 | **0.8 days** | **$459** |
+
+#### 17B tokens (full FineWeb-Edu sample + Dolma2)
+
+| GPUs | Time | Cost (RunPod spot) |
+|---|---|---|
+| 1× H100 | **6.6 days** | **$475** |
+| 2× H100 | **3.6 days** | **$517** |
+| 4× H100 | **2.1 days** | **$603** |
+| 8× H100 | **1.3 days** | **$746** |
+
+#### 100B tokens (full FineWeb-Edu)
+
+| GPUs | Time | Cost (RunPod spot) |
+|---|---|---|
+| 1× H100 | **38 days** | **$2,700** |
+| 4× H100 | **12 days** | **$3,400** |
+
+### 11.3 Recommendation
+
+| Goal | Best config | Time | Cost |
+|---|---|---|---|
+| Fastest results | 4× H100 | 1.2 days | $345 |
+| Best cost-efficiency | 1× H100 | 3.9 days | $280 |
+| MacBook prototype only | M5 Max | 24 days (1B tok) | Free |
+
+**1× H100 is the sweet spot** — $280 for a converged 2B model. 4×H100 saves 2.7 days at only $65 extra. The tower at `136.70.225.97` (4×H100) would give 1.2-day turnaround if reachable.
+
+### 11.4 Exact costs (RunPod, Dec 2026 spot pricing)
+
+```
+1× H100 SXM 80GB:  $2.99/hr  ($72/day)
+2× H100 SXM 80GB:  $5.98/hr  ($144/day)
+4× H100 SXM 80GB:  $11.96/hr ($287/day)
+8× H100 SXM 80GB:  $23.92/hr ($574/day)
+```
+
+Add ~$50 for storage (200GB container disk) + data transfer.
+
